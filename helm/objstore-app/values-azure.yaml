@@ -1,0 +1,5 @@
+storage:
+  backend: azure
+  providerName: azure
+  azure:
+    container: szakdolgozat-objstore

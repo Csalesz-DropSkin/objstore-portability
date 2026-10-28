@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-storage
+data:
+  STORAGE_BACKEND: {{ .Values.storage.backend | quote }}
+  PROVIDER_NAME: {{ .Values.storage.providerName | quote }}
+  {{- if eq .Values.storage.backend "s3" }}
+  S3_BUCKET: {{ .Values.storage.s3.bucket | quote }}
+  S3_ENDPOINT_URL: {{ .Values.storage.s3.endpointUrl | quote }}
+  S3_REGION: {{ .Values.storage.s3.region | quote }}
+  S3_ADDRESSING_STYLE: {{ .Values.storage.s3.addressingStyle | quote }}
+  {{- else }}
+  AZURE_CONTAINER: {{ .Values.storage.azure.container | quote }}
+  {{- end }}
