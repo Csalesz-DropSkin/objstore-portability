@@ -1,0 +1,7 @@
+storage:
+  backend: s3
+  providerName: otc
+  s3:
+    bucket: szakdolgozat-objstore-otc
+    endpointUrl: https://obs.eu-de.otc.t-systems.com
+    region: eu-de

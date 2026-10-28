@@ -1,0 +1,6 @@
+storage:
+  backend: s3
+  providerName: aws
+  s3:
+    bucket: szakdolgozat-objstore-aws
+    region: eu-central-1

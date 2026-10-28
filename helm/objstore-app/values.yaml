@@ -1,0 +1,21 @@
+image:
+  repository: ghcr.io/csalesz-dropskin/objstore-app
+  tag: "latest"
+
+replicas: 2
+
+storage:
+  backend: s3
+  providerName: aws
+  s3:
+    bucket: ""
+    endpointUrl: ""
+    region: ""
+    addressingStyle: virtual
+  azure:
+    container: ""
+
+existingSecret: storage-credentials
+
+compatJob:
+  enabled: true

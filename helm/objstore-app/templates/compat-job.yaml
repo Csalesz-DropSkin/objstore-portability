@@ -1,0 +1,23 @@
+{{- if .Values.compatJob.enabled }}
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ .Release.Name }}-compat
+  annotations:
+    "helm.sh/hook": post-install,post-upgrade
+    "helm.sh/hook-delete-policy": before-hook-creation
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: compat
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          command: ["python", "compat.py"]
+          envFrom:
+            - configMapRef:
+                name: {{ .Release.Name }}-storage
+            - secretRef:
+                name: {{ .Values.existingSecret }}
+{{- end }}
