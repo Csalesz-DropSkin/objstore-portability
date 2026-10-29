@@ -1,0 +1,138 @@
+{
+  "provider": "azure",
+  "timestamp": "20261029-225251",
+  "results": [
+    {
+      "test": "put",
+      "status": "ok",
+      "ms": 394.7,
+      "error": null
+    },
+    {
+      "test": "get",
+      "status": "ok",
+      "ms": 13.8,
+      "error": null
+    },
+    {
+      "test": "head_size",
+      "status": "ok",
+      "ms": 11.9,
+      "error": null
+    },
+    {
+      "test": "content_type",
+      "status": "ok",
+      "ms": 12.4,
+      "error": null
+    },
+    {
+      "test": "metadata",
+      "status": "ok",
+      "ms": 11.6,
+      "error": null
+    },
+    {
+      "test": "metadata_key_case",
+      "status": "ok",
+      "ms": 24.0,
+      "error": null
+    },
+    {
+      "test": "metadata_non_ascii",
+      "status": "fail",
+      "ms": 4.6,
+      "error": "UnicodeEncodeError: 'latin-1' codec can't encode character '\\u0171' in position 6: ordinal not in range(256)"
+    },
+    {
+      "test": "list_prefix",
+      "status": "ok",
+      "ms": 251.9,
+      "error": null
+    },
+    {
+      "test": "read_after_write",
+      "status": "ok",
+      "ms": 72.3,
+      "error": null
+    },
+    {
+      "test": "range_get",
+      "status": "ok",
+      "ms": 13.5,
+      "error": null
+    },
+    {
+      "test": "conditional_get",
+      "status": "fail",
+      "ms": 23.8,
+      "error": "ResourceModifiedError: Operation returned an invalid status 'The condition specified using HTTP conditional header(s) is not met.'\nErrorCode:ConditionNotMet"
+    },
+    {
+      "test": "copy",
+      "status": "ok",
+      "ms": 50.3,
+      "error": null
+    },
+    {
+      "test": "copy_metadata",
+      "status": "ok",
+      "ms": 12.2,
+      "error": null
+    },
+    {
+      "test": "presigned_url",
+      "status": "ok",
+      "ms": 101.7,
+      "error": null
+    },
+    {
+      "test": "presigned_upload",
+      "status": "fail",
+      "ms": 53.7,
+      "error": "HTTPError: HTTP Error 400: An HTTP header that's mandatory for this request is not specified."
+    },
+    {
+      "test": "multipart_upload",
+      "status": "ok",
+      "ms": 1727.3,
+      "error": null
+    },
+    {
+      "test": "storage_class",
+      "status": "ok",
+      "ms": 26.9,
+      "error": null
+    },
+    {
+      "test": "sse",
+      "status": "eltéréssel",
+      "ms": 26.3,
+      "error": "titkosítás jelölése: service-managed"
+    },
+    {
+      "test": "versions",
+      "status": "ok",
+      "ms": 26.5,
+      "error": null
+    },
+    {
+      "test": "not_found",
+      "status": "ok",
+      "ms": 11.1,
+      "error": null
+    },
+    {
+      "test": "delete_missing",
+      "status": "eltéréssel",
+      "ms": 12.0,
+      "error": "nem létező objektum törlése hibát ad (nem idempotens)"
+    },
+    {
+      "test": "delete",
+      "status": "ok",
+      "ms": 47.6,
+      "error": null
+    }
+  ]
+}

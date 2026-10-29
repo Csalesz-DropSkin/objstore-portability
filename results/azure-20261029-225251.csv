@@ -1,0 +1,24 @@
+provider,test,status,ms,error
+azure,put,ok,394.7,
+azure,get,ok,13.8,
+azure,head_size,ok,11.9,
+azure,content_type,ok,12.4,
+azure,metadata,ok,11.6,
+azure,metadata_key_case,ok,24.0,
+azure,metadata_non_ascii,fail,4.6,UnicodeEncodeError: 'latin-1' codec can't encode character '\u0171' in position 6: ordinal not in range(256)
+azure,list_prefix,ok,251.9,
+azure,read_after_write,ok,72.3,
+azure,range_get,ok,13.5,
+azure,conditional_get,fail,23.8,"ResourceModifiedError: Operation returned an invalid status 'The condition specified using HTTP conditional header(s) is not met.'
+ErrorCode:ConditionNotMet"
+azure,copy,ok,50.3,
+azure,copy_metadata,ok,12.2,
+azure,presigned_url,ok,101.7,
+azure,presigned_upload,fail,53.7,HTTPError: HTTP Error 400: An HTTP header that's mandatory for this request is not specified.
+azure,multipart_upload,ok,1727.3,
+azure,storage_class,ok,26.9,
+azure,sse,eltéréssel,26.3,titkosítás jelölése: service-managed
+azure,versions,ok,26.5,
+azure,not_found,ok,11.1,
+azure,delete_missing,eltéréssel,12.0,nem létező objektum törlése hibát ad (nem idempotens)
+azure,delete,ok,47.6,
