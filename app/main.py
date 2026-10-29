@@ -1,13 +1,18 @@
-from fastapi import FastAPI, Form, HTTPException, UploadFile
-from fastapi.responses import RedirectResponse
+from fastapi import FastAPI, Form, UploadFile
+from fastapi.responses import JSONResponse, RedirectResponse
 from prometheus_fastapi_instrumentator import Instrumentator
 
 from compat import run_suite
-from storage import create_adapter
+from storage import ObjectNotFound, create_adapter
 
 app = FastAPI(title="Hordozható fájlmegosztó")
 store = create_adapter()
 Instrumentator().instrument(app).expose(app)
+
+
+@app.exception_handler(ObjectNotFound)
+async def not_found(request, exc):
+    return JSONResponse(status_code=404, content={"detail": f"nem található: {exc}"})
 
 
 @app.get("/healthz")
@@ -26,19 +31,16 @@ def list_files(prefix: str = ""):
 
 
 @app.post("/files")
-async def upload(file: UploadFile, folder: str = Form(""), author: str = Form("")):
+def upload(file: UploadFile, folder: str = Form(""), author: str = Form("")):
     key = f"{folder.strip('/')}/{file.filename}".lstrip("/")
-    store.put(key, await file.read(), metadata={"author": author} if author else None,
-              content_type=file.content_type)
+    store.upload_file(key, file.file, metadata={"author": author} if author else None,
+                      content_type=file.content_type)
     return {"key": key}
 
 
 @app.get("/files/{key:path}/info")
 def info(key: str):
-    try:
-        return store.head(key)
-    except Exception as exc:
-        raise HTTPException(404, str(exc))
+    return store.head(key)
 
 
 @app.get("/files/{key:path}/download")
