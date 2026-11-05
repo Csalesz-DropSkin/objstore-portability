@@ -3,21 +3,41 @@ apiVersion: batch/v1
 kind: Job
 metadata:
   name: {{ .Release.Name }}-compat
+  labels:
+    app: {{ .Release.Name }}-compat
   annotations:
     "helm.sh/hook": post-install,post-upgrade
     "helm.sh/hook-delete-policy": before-hook-creation
 spec:
   backoffLimit: 0
   template:
+    metadata:
+      labels:
+        app: {{ .Release.Name }}-compat
+        provider: {{ .Values.storage.providerName }}
     spec:
       restartPolicy: Never
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
       containers:
         - name: compat
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
           command: ["python", "compat.py"]
+          env:
+            - name: COMPAT_LARGE_MB
+              value: {{ .Values.compatJob.largeMb | quote }}
+            - name: COMPAT_RUNNER
+              value: kubernetes
           envFrom:
             - configMapRef:
                 name: {{ .Release.Name }}-storage
             - secretRef:
                 name: {{ .Values.existingSecret }}
+          securityContext:
+            {{- toYaml .Values.securityContext | nindent 12 }}
+          resources:
+            {{- toYaml .Values.compatJob.resources | nindent 12 }}
 {{- end }}

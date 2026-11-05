@@ -1,0 +1,57 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r app/requirements.txt
+      - run: python -m compileall -q app
+      - name: Import check
+        working-directory: app
+        env:
+          STORAGE_BACKEND: s3
+          S3_BUCKET: dummy
+          S3_REGION: eu-central-1
+          AWS_ACCESS_KEY_ID: dummy
+          AWS_SECRET_ACCESS_KEY: dummy
+        run: python -c "import main"
+
+  helm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+      - run: helm lint helm/objstore-app
+      - name: Render per provider
+        run: |
+          for p in aws azure otc; do
+            helm template objstore helm/objstore-app -f helm/objstore-app/values-$p.yaml > /dev/null
+          done
+
+  terraform:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        dir: [infra/aws, infra/azure]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: opentofu/setup-opentofu@v1
+      - run: tofu fmt -check -recursive
+        working-directory: ${{ matrix.dir }}
+      - run: tofu init -backend=false
+        working-directory: ${{ matrix.dir }}
+      - run: tofu validate
+        working-directory: ${{ matrix.dir }}

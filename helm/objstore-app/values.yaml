@@ -1,6 +1,9 @@
 image:
   repository: ghcr.io/csalesz-dropskin/objstore-app
   tag: "latest"
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
 
 replicas: 2
 
@@ -17,5 +20,30 @@ storage:
 
 existingSecret: storage-credentials
 
+service:
+  type: ClusterIP
+  port: 80
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 128Mi
+  limits:
+    memory: 512Mi
+
+securityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  allowPrivilegeEscalation: false
+  capabilities:
+    drop: ["ALL"]
+
 compatJob:
   enabled: true
+  largeMb: 20
+  resources:
+    requests:
+      cpu: 100m
+      memory: 256Mi
+    limits:
+      memory: 512Mi

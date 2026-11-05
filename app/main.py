@@ -2,7 +2,7 @@ from fastapi import FastAPI, Form, UploadFile
 from fastapi.responses import JSONResponse, RedirectResponse
 from prometheus_fastapi_instrumentator import Instrumentator
 
-from compat import run_suite
+from compat import run_info, run_suite
 from storage import ObjectNotFound, create_adapter
 
 app = FastAPI(title="Hordozható fájlmegosztó")
@@ -67,4 +67,4 @@ def delete(key: str):
 
 @app.post("/compat/run")
 def compat():
-    return {"provider": store.provider, "results": run_suite(store)}
+    return {"provider": store.provider, **run_info(), "results": run_suite(store)}
