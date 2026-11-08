@@ -15,6 +15,11 @@ async def not_found(request, exc):
     return JSONResponse(status_code=404, content={"detail": f"nem található: {exc}"})
 
 
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse("/docs")
+
+
 @app.get("/healthz")
 def healthz():
     return {"status": "ok"}
