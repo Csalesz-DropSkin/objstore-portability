@@ -87,7 +87,7 @@ helm install objstore ..\..\helm\objstore-app `
 
 Az Azure for Students előfizetés csak néhány régiót enged (spaincentral, austriaeast,
 italynorth, francecentral, swedencentral). Ha a node VM-mérete kvóta miatt nem indul,
-próbáld más mérettel: `-var node_vm_size=Standard_B2s_v2`.
+próbáld a hibaüzenetben felsorolt méretek egyikével, például: `-var node_vm_size=Standard_B2as_v2`.
 
 ## Eredmény és kipróbálás (mindkét fürtön ugyanígy)
 

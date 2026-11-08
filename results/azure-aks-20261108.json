@@ -1,0 +1,139 @@
+{
+  "provider": "azure",
+  "commit": "721b22ee98892c61515239b0b3bd19ff9cca8b91",
+  "runner": "kubernetes",
+  "results": [
+    {
+      "test": "put",
+      "status": "ok",
+      "ms": 43.9,
+      "error": null
+    },
+    {
+      "test": "get",
+      "status": "ok",
+      "ms": 7.1,
+      "error": null
+    },
+    {
+      "test": "head_size",
+      "status": "ok",
+      "ms": 5.0,
+      "error": null
+    },
+    {
+      "test": "content_type",
+      "status": "ok",
+      "ms": 5.4,
+      "error": null
+    },
+    {
+      "test": "metadata",
+      "status": "ok",
+      "ms": 5.0,
+      "error": null
+    },
+    {
+      "test": "metadata_key_case",
+      "status": "ok",
+      "ms": 14.9,
+      "error": null
+    },
+    {
+      "test": "metadata_non_ascii",
+      "status": "fail",
+      "ms": 2.0,
+      "error": "UnicodeEncodeError: 'latin-1' codec can't encode character '\\u0171' in position 6: ordinal not in range(256)"
+    },
+    {
+      "test": "list_prefix",
+      "status": "ok",
+      "ms": 36.3,
+      "error": null
+    },
+    {
+      "test": "read_after_write",
+      "status": "ok",
+      "ms": 35.7,
+      "error": null
+    },
+    {
+      "test": "range_get",
+      "status": "ok",
+      "ms": 6.6,
+      "error": null
+    },
+    {
+      "test": "conditional_get",
+      "status": "fail",
+      "ms": 12.5,
+      "error": "ResourceModifiedError: Operation returned an invalid status 'The condition specified using HTTP conditional header(s) is not met.'\nErrorCode:ConditionNotMet"
+    },
+    {
+      "test": "copy",
+      "status": "ok",
+      "ms": 28.5,
+      "error": null
+    },
+    {
+      "test": "copy_metadata",
+      "status": "ok",
+      "ms": 5.6,
+      "error": null
+    },
+    {
+      "test": "presigned_url",
+      "status": "ok",
+      "ms": 24.2,
+      "error": null
+    },
+    {
+      "test": "presigned_upload",
+      "status": "fail",
+      "ms": 10.0,
+      "error": "HTTPError: HTTP Error 400: An HTTP header that's mandatory for this request is not specified."
+    },
+    {
+      "test": "multipart_upload",
+      "status": "ok",
+      "ms": 204.8,
+      "error": null
+    },
+    {
+      "test": "storage_class",
+      "status": "ok",
+      "ms": 14.3,
+      "error": null
+    },
+    {
+      "test": "sse",
+      "status": "eltéréssel",
+      "ms": 13.6,
+      "error": "titkosítás jelölése: service-managed"
+    },
+    {
+      "test": "versions",
+      "status": "ok",
+      "ms": 14.4,
+      "error": null
+    },
+    {
+      "test": "not_found",
+      "status": "ok",
+      "ms": 4.7,
+      "error": null
+    },
+    {
+      "test": "delete_missing",
+      "status": "eltéréssel",
+      "ms": 5.4,
+      "error": "nem létező objektum törlése hibát ad (nem idempotens)"
+    },
+    {
+      "test": "delete",
+      "status": "ok",
+      "ms": 27.7,
+      "error": null
+    }
+  ]
+}
