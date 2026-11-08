@@ -1,0 +1,139 @@
+﻿{
+  "provider": "aws",
+  "commit": "721b22ee98892c61515239b0b3bd19ff9cca8b91",
+  "runner": "kubernetes",
+  "results": [
+    {
+      "test": "put",
+      "status": "ok",
+      "ms": 58.0,
+      "error": null
+    },
+    {
+      "test": "get",
+      "status": "ok",
+      "ms": 31.3,
+      "error": null
+    },
+    {
+      "test": "head_size",
+      "status": "ok",
+      "ms": 17.2,
+      "error": null
+    },
+    {
+      "test": "content_type",
+      "status": "ok",
+      "ms": 10.1,
+      "error": null
+    },
+    {
+      "test": "metadata",
+      "status": "ok",
+      "ms": 13.6,
+      "error": null
+    },
+    {
+      "test": "metadata_key_case",
+      "status": "eltéréssel",
+      "ms": 37.6,
+      "error": "a kulcs kis-nagybetűi nem maradtak meg: ['szerzonev']"
+    },
+    {
+      "test": "metadata_non_ascii",
+      "status": "fail",
+      "ms": 0.1,
+      "error": "ParamValidationError: Parameter validation failed:\nNon ascii characters found in S3 metadata for key \"cim\", value: \"árvíztűrő\".  \nS3 metadata can only contain ASCII characters. "
+    },
+    {
+      "test": "list_prefix",
+      "status": "ok",
+      "ms": 26.2,
+      "error": null
+    },
+    {
+      "test": "read_after_write",
+      "status": "ok",
+      "ms": 107.0,
+      "error": null
+    },
+    {
+      "test": "range_get",
+      "status": "ok",
+      "ms": 22.4,
+      "error": null
+    },
+    {
+      "test": "conditional_get",
+      "status": "ok",
+      "ms": 23.1,
+      "error": null
+    },
+    {
+      "test": "copy",
+      "status": "ok",
+      "ms": 60.1,
+      "error": null
+    },
+    {
+      "test": "copy_metadata",
+      "status": "ok",
+      "ms": 13.9,
+      "error": null
+    },
+    {
+      "test": "presigned_url",
+      "status": "ok",
+      "ms": 32.8,
+      "error": null
+    },
+    {
+      "test": "presigned_upload",
+      "status": "ok",
+      "ms": 57.5,
+      "error": null
+    },
+    {
+      "test": "multipart_upload",
+      "status": "ok",
+      "ms": 424.1,
+      "error": null
+    },
+    {
+      "test": "storage_class",
+      "status": "ok",
+      "ms": 44.0,
+      "error": null
+    },
+    {
+      "test": "sse",
+      "status": "ok",
+      "ms": 38.9,
+      "error": null
+    },
+    {
+      "test": "versions",
+      "status": "ok",
+      "ms": 40.4,
+      "error": null
+    },
+    {
+      "test": "not_found",
+      "status": "ok",
+      "ms": 12.2,
+      "error": null
+    },
+    {
+      "test": "delete_missing",
+      "status": "ok",
+      "ms": 23.7,
+      "error": null
+    },
+    {
+      "test": "delete",
+      "status": "ok",
+      "ms": 58.3,
+      "error": null
+    }
+  ]
+}

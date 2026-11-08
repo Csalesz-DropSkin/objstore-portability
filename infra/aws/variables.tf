@@ -25,7 +25,7 @@ variable "cluster_version" {
 
 variable "node_instance_type" {
   type    = string
-  default = "t3.medium"
+  default = "m7i-flex.large"
 }
 
 variable "node_count" {
