@@ -3,6 +3,7 @@ import csv
 import io
 import json
 import os
+import subprocess
 import time
 import urllib.request
 import uuid
@@ -182,13 +183,24 @@ def run_suite(store: StorageAdapter, large_mb: int | None = None) -> list[dict]:
     return results
 
 
+def run_info() -> dict:
+    commit = os.environ.get("GIT_COMMIT")
+    if not commit:
+        try:
+            commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True,
+                                    check=True, cwd=Path(__file__).parent).stdout.strip()
+        except Exception:
+            commit = None
+    return {"commit": commit, "runner": os.environ.get("COMPAT_RUNNER", "local")}
+
+
 def save_results(provider: str, results: list[dict], out_dir: str) -> list[Path]:
     out = Path(out_dir)
     out.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     json_path = out / f"{provider}-{stamp}.json"
     csv_path = out / f"{provider}-{stamp}.csv"
-    json_path.write_text(json.dumps({"provider": provider, "timestamp": stamp,
+    json_path.write_text(json.dumps({"provider": provider, "timestamp": stamp, **run_info(),
                                      "results": results}, ensure_ascii=False, indent=2),
                          encoding="utf-8")
     with csv_path.open("w", newline="", encoding="utf-8") as f:
@@ -207,7 +219,7 @@ if __name__ == "__main__":
 
     adapter = create_adapter()
     suite = run_suite(adapter, args.large_mb)
-    print(json.dumps({"provider": adapter.provider, "results": suite},
+    print(json.dumps({"provider": adapter.provider, **run_info(), "results": suite},
                      ensure_ascii=False, indent=2))
     if args.out:
         for path in save_results(adapter.provider, suite, args.out):

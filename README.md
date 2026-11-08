@@ -20,3 +20,7 @@ python compat.py --out ../results
 Eredmény tesztenként: `ok`, `eltéréssel` (működik, de másképp viselkedik), `fail`.
 A `--out` mappába `<szolgáltató>-<időbélyeg>.json` és `.csv` kerül.
 `--large-mb` / `COMPAT_LARGE_MB`: a multipart teszt fájlmérete (alapból 20 MB).
+
+## Telepítés Kubernetesre
+
+Infrastruktúra (OpenTofu) és Helm-telepítés AWS EKS-re és Azure AKS-re: [infra/README.md](infra/README.md).
