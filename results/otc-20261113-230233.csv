@@ -1,0 +1,25 @@
+provider,test,status,ms,error
+otc,put,fail,510.6,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,get,fail,35.0,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,head_size,fail,36.4,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,content_type,fail,32.9,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,metadata,fail,32.3,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,metadata_key_case,fail,64.3,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,metadata_non_ascii,fail,0.1,"ParamValidationError: Parameter validation failed:
+Non ascii characters found in S3 metadata for key ""cim"", value: ""árvíztűrő"".  
+S3 metadata can only contain ASCII characters. "
+otc,list_prefix,fail,94.1,AssertionError: nem jelenik meg a listában
+otc,read_after_write,fail,65.8,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,range_get,fail,34.2,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,conditional_get,fail,33.5,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,copy,fail,37.5,ObjectNotFound: compat-test/91c4a427/proba.txt
+otc,copy_metadata,fail,32.8,ObjectNotFound: compat-test/91c4a427/masolat.txt
+otc,presigned_url,fail,203.1,HTTPError: HTTP Error 404: Not Found
+otc,presigned_upload,ok,181.9,
+otc,multipart_upload,fail,942.8,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the UploadPart operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,storage_class,fail,69.4,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,sse,fail,70.0,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,versions,fail,70.2,ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed.
+otc,not_found,ok,36.4,
+otc,delete_missing,ok,37.7,
+otc,delete,ok,118.4,

@@ -1,0 +1,140 @@
+{
+  "provider": "otc",
+  "timestamp": "20261113-225950",
+  "commit": "c3bcd44fce892ffe3ab1ea84e9bbf35b46cad087",
+  "runner": "local",
+  "results": [
+    {
+      "test": "put",
+      "status": "fail",
+      "ms": 483.0,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "get",
+      "status": "fail",
+      "ms": 32.9,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "head_size",
+      "status": "fail",
+      "ms": 31.4,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "content_type",
+      "status": "fail",
+      "ms": 30.1,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "metadata",
+      "status": "fail",
+      "ms": 32.1,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "metadata_key_case",
+      "status": "fail",
+      "ms": 59.5,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "metadata_non_ascii",
+      "status": "fail",
+      "ms": 0.1,
+      "error": "ParamValidationError: Parameter validation failed:\nNon ascii characters found in S3 metadata for key \"cim\", value: \"árvíztűrő\".  \nS3 metadata can only contain ASCII characters. "
+    },
+    {
+      "test": "list_prefix",
+      "status": "fail",
+      "ms": 87.8,
+      "error": "AssertionError: nem jelenik meg a listában"
+    },
+    {
+      "test": "read_after_write",
+      "status": "fail",
+      "ms": 58.5,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "range_get",
+      "status": "fail",
+      "ms": 30.1,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "conditional_get",
+      "status": "fail",
+      "ms": 31.0,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "copy",
+      "status": "fail",
+      "ms": 33.9,
+      "error": "ObjectNotFound: compat-test/e296ea50/proba.txt"
+    },
+    {
+      "test": "copy_metadata",
+      "status": "fail",
+      "ms": 31.6,
+      "error": "ObjectNotFound: compat-test/e296ea50/masolat.txt"
+    },
+    {
+      "test": "presigned_url",
+      "status": "fail",
+      "ms": 179.7,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "test": "presigned_upload",
+      "status": "ok",
+      "ms": 268.2,
+      "error": null
+    },
+    {
+      "test": "multipart_upload",
+      "status": "fail",
+      "ms": 867.7,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the UploadPart operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "storage_class",
+      "status": "fail",
+      "ms": 59.3,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "sse",
+      "status": "fail",
+      "ms": 128.1,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "versions",
+      "status": "fail",
+      "ms": 56.0,
+      "error": "ClientError: An error occurred (XAmzContentSHA256Mismatch) when calling the PutObject operation: The provided 'x-amz-content-sha256' header does not match what was computed."
+    },
+    {
+      "test": "not_found",
+      "status": "ok",
+      "ms": 30.4,
+      "error": null
+    },
+    {
+      "test": "delete_missing",
+      "status": "ok",
+      "ms": 31.7,
+      "error": null
+    },
+    {
+      "test": "delete",
+      "status": "ok",
+      "ms": 99.7,
+      "error": null
+    }
+  ]
+}

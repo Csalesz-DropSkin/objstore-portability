@@ -1,0 +1,25 @@
+provider,test,status,ms,error
+otc,put,ok,460.5,
+otc,get,ok,34.0,
+otc,head_size,ok,31.7,
+otc,content_type,ok,31.9,
+otc,metadata,ok,32.2,
+otc,metadata_key_case,eltéréssel,97.8,a kulcs kis-nagybetűi nem maradtak meg: ['szerzonev']
+otc,metadata_non_ascii,fail,0.1,"ParamValidationError: Parameter validation failed:
+Non ascii characters found in S3 metadata for key ""cim"", value: ""árvíztűrő"".  
+S3 metadata can only contain ASCII characters. "
+otc,list_prefix,ok,90.9,
+otc,read_after_write,ok,243.4,
+otc,range_get,ok,34.3,
+otc,conditional_get,ok,65.5,
+otc,copy,ok,95.4,
+otc,copy_metadata,ok,33.2,
+otc,presigned_url,ok,215.6,
+otc,presigned_upload,ok,195.2,
+otc,multipart_upload,ok,1385.8,
+otc,storage_class,ok,111.1,
+otc,sse,ok,118.3,
+otc,versions,ok,220.6,
+otc,not_found,ok,35.7,
+otc,delete_missing,ok,40.7,
+otc,delete,ok,143.7,
