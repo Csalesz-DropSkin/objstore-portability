@@ -30,6 +30,16 @@ variable "tags" {
     condition     = can(regex("^\\d{4}-\\d{2}-\\d{2}$", lookup(var.tags, "ExpireDate", "")))
     error_message = "ExpireDate must use the YYYY-MM-DD format."
   }
+
+  validation {
+    condition     = alltrue([for k, val in var.tags : length(k) <= 36 && length(val) <= 43])
+    error_message = "Tag keys may be at most 36 and tag values at most 43 characters long."
+  }
+
+  validation {
+    condition     = alltrue([for val in values(var.tags) : can(regex("^[A-Za-z0-9_.-]+$", val))])
+    error_message = "Tag values may only contain letters, digits, hyphens, underscores and periods (no spaces): OBS and CCE reject anything else."
+  }
 }
 
 variable "enable_cluster" {
@@ -50,6 +60,11 @@ variable "admin_cidr" {
 variable "vpc_cidr" {
   type    = string
   default = "10.50.0.0/16"
+}
+
+variable "container_cidr" {
+  type    = string
+  default = "172.16.0.0/16"
 }
 
 variable "cluster_flavor" {

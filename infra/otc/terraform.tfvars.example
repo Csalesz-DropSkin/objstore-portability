@@ -2,8 +2,8 @@ region            = "eu-de"
 availability_zone = "eu-de-01"
 
 tags = {
-  Owner      = "Kallay Tamas"
-  Purpose    = "BSc thesis - object storage portability test"
+  Owner      = "Kallay-Tamas"
+  Purpose    = "BSc-thesis-storage-portability-test"
   System     = "objstore-portability"
   ExpireDate = "2026-12-15"
 }

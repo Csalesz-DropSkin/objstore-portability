@@ -52,9 +52,15 @@ resource "opentelekomcloud_cce_cluster_v3" "this" {
   container_network_type = "overlay_l2"
   authentication_mode    = "rbac"
   eip                    = opentelekomcloud_vpc_eip_v1.api[0].publicip[0].ip_address
-  api_access_trustlist   = [var.admin_cidr]
+  container_network_cidr = var.container_cidr
+  api_access_trustlist   = [var.admin_cidr, var.vpc_cidr, var.container_cidr]
   delete_evs             = "true"
   delete_net             = "true"
+
+  timeouts {
+    create = "40m"
+    delete = "30m"
+  }
 
   lifecycle {
     precondition {
@@ -109,6 +115,11 @@ resource "opentelekomcloud_cce_node_v3" "this" {
   data_volumes {
     size       = 100
     volumetype = "SAS"
+  }
+
+  timeouts {
+    create = "30m"
+    delete = "30m"
   }
 }
 
