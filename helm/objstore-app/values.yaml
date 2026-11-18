@@ -15,6 +15,7 @@ storage:
     endpointUrl: ""
     region: ""
     addressingStyle: virtual
+    checksumWhenRequired: false
   azure:
     container: ""
 

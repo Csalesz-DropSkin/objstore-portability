@@ -45,7 +45,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        dir: [infra/aws, infra/azure]
+        dir: [infra/aws, infra/azure, infra/otc]
     steps:
       - uses: actions/checkout@v4
       - uses: opentofu/setup-opentofu@v1

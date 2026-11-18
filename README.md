@@ -23,4 +23,4 @@ A `--out` mappába `<szolgáltató>-<időbélyeg>.json` és `.csv` kerül.
 
 ## Telepítés Kubernetesre
 
-Infrastruktúra (OpenTofu) és Helm-telepítés AWS EKS-re és Azure AKS-re: [infra/README.md](infra/README.md).
+Infrastruktúra (OpenTofu) és Helm-telepítés AWS EKS-re, Azure AKS-re és T Cloud Public CCE-re: [infra/README.md](infra/README.md).

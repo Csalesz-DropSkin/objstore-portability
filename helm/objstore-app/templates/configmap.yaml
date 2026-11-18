@@ -10,6 +10,10 @@ data:
   S3_ENDPOINT_URL: {{ .Values.storage.s3.endpointUrl | quote }}
   S3_REGION: {{ .Values.storage.s3.region | quote }}
   S3_ADDRESSING_STYLE: {{ .Values.storage.s3.addressingStyle | quote }}
+  {{- if .Values.storage.s3.checksumWhenRequired }}
+  AWS_REQUEST_CHECKSUM_CALCULATION: "when_required"
+  AWS_RESPONSE_CHECKSUM_VALIDATION: "when_required"
+  {{- end }}
   {{- else }}
   AZURE_CONTAINER: {{ .Values.storage.azure.container | quote }}
   {{- end }}
