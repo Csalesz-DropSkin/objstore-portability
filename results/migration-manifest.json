@@ -1,0 +1,4858 @@
+{
+  "created": "2026-11-29T20:50:36+00:00",
+  "source": "aws",
+  "bucket": "szakdolgozat-objstore-aws-7d2084",
+  "prefix": "migration/",
+  "objects": [
+    {
+      "key": "docs/file-0000.bin",
+      "size": 12582912,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "0",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "4efb2db5127d358b9fa0675df46890b70c4ecde47da64ec33e1d6af28411abd0",
+      "sha256_versions": [
+        "4efb2db5127d358b9fa0675df46890b70c4ecde47da64ec33e1d6af28411abd0"
+      ],
+      "multipart": true
+    },
+    {
+      "key": "docs/2025/file-0001.bin",
+      "size": 38937,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "1",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9dfab8a6937feaf3b52e1267d43870f24ada5869426d95d490cd74508b2c35bd",
+      "sha256_versions": [
+        "9dfab8a6937feaf3b52e1267d43870f24ada5869426d95d490cd74508b2c35bd"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0002.bin",
+      "size": 43069,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "2",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3a4bdcb67fcc89df0b9a6d2f24b38b45ce27e1c9b144a635613ae5ff215cffc1",
+      "sha256_versions": [
+        "3a4bdcb67fcc89df0b9a6d2f24b38b45ce27e1c9b144a635613ae5ff215cffc1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0003.bin",
+      "size": 42371,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "3",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "70129990f92817e75a530beb3f74500b9df29885e66944930de52076a7c75b8f",
+      "sha256_versions": [
+        "70129990f92817e75a530beb3f74500b9df29885e66944930de52076a7c75b8f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0004.bin",
+      "size": 34958,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "4",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "916f0f5f87024765f887f68b4cd35cd25ddfc9c16334d3a2359a5c54e31fca06",
+      "sha256_versions": [
+        "916f0f5f87024765f887f68b4cd35cd25ddfc9c16334d3a2359a5c54e31fca06"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0005.bin",
+      "size": 2605,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "5",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "07ae58e59153dcc3b01db4b338c260bc25ba2e608747d6cdea9f5ab9c9c70350",
+      "sha256_versions": [
+        "bcbfe9c1742223bb797d4e0a0c3635cbcfdd184fe31d84a127c21e5b18676654",
+        "c171a8afec57372245fcd0d668e1b3a2243aff853dbf6ed455f543838473e174",
+        "07ae58e59153dcc3b01db4b338c260bc25ba2e608747d6cdea9f5ab9c9c70350"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0006.bin",
+      "size": 59514,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "6",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9a5673e255ca8f5ce97e76924a839d0e0f828cecdf631012afa2cde02b375e66",
+      "sha256_versions": [
+        "9a5673e255ca8f5ce97e76924a839d0e0f828cecdf631012afa2cde02b375e66"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0007.bin",
+      "size": 4810,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "7",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "0845e0de149cefc059690fe5c538b6aab89b0d501b2bb45d4de5c6dc4192160b",
+      "sha256_versions": [
+        "0845e0de149cefc059690fe5c538b6aab89b0d501b2bb45d4de5c6dc4192160b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0008.bin",
+      "size": 64413,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "8",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "160d82a2d7d6311b55a77dafc31a721ec47f79c5686e1ca4726f0da8e3bbc43e",
+      "sha256_versions": [
+        "160d82a2d7d6311b55a77dafc31a721ec47f79c5686e1ca4726f0da8e3bbc43e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0009.bin",
+      "size": 13939,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "9",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c25fe21bd2e2479d4b3e7d6792a4e7eed57f9b9324a8e58ba65183c7add3ae65",
+      "sha256_versions": [
+        "c25fe21bd2e2479d4b3e7d6792a4e7eed57f9b9324a8e58ba65183c7add3ae65"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0010.bin",
+      "size": 1832,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "10",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "114c2d9c5fccc2c907c7385c5edf01c4d946df72f90a5eb7ffae7c8173fd9d27",
+      "sha256_versions": [
+        "114c2d9c5fccc2c907c7385c5edf01c4d946df72f90a5eb7ffae7c8173fd9d27"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0011.bin",
+      "size": 28126,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "11",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "0aa2283fa595daf9116defeac1e34838e55e84dd54cf7a3927d469322cc60f8e",
+      "sha256_versions": [
+        "0aa2283fa595daf9116defeac1e34838e55e84dd54cf7a3927d469322cc60f8e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0012.bin",
+      "size": 38375,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "12",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "77b90f8333f03c8099b8c04298e2b44b30784faeb70297cd7f9c6eb36c74d5b1",
+      "sha256_versions": [
+        "77b90f8333f03c8099b8c04298e2b44b30784faeb70297cd7f9c6eb36c74d5b1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0013.bin",
+      "size": 44807,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "13",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ad5b6d6803a351357f55aeb6b61495110d77eeaac6f6118be782c29655faaa46",
+      "sha256_versions": [
+        "ad5b6d6803a351357f55aeb6b61495110d77eeaac6f6118be782c29655faaa46"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0014.bin",
+      "size": 48239,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "14",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "024d56675fc362822e80b86d1d824cf54b930ac75e01c8beb0746f57d032d3a6",
+      "sha256_versions": [
+        "024d56675fc362822e80b86d1d824cf54b930ac75e01c8beb0746f57d032d3a6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0015.bin",
+      "size": 51722,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "15",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ba1d4b2a86550b028de1f6dc2e42b9f77e0a10b0a9f03b0a1788cd25f117f615",
+      "sha256_versions": [
+        "ba1d4b2a86550b028de1f6dc2e42b9f77e0a10b0a9f03b0a1788cd25f117f615"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0016.bin",
+      "size": 11413,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "16",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "66be76fbeadf3b0f2f068f5f5501ef0886a50438dd652381e61c1edb5663b773",
+      "sha256_versions": [
+        "66be76fbeadf3b0f2f068f5f5501ef0886a50438dd652381e61c1edb5663b773"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0017.bin",
+      "size": 44684,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "17",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3155cf15ce2a57c6ab2f7c3082d1c1bc622a9c2f8a9119167e4bb7016987cca5",
+      "sha256_versions": [
+        "3155cf15ce2a57c6ab2f7c3082d1c1bc622a9c2f8a9119167e4bb7016987cca5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0018.bin",
+      "size": 27191,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "18",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "bd983ee5b673522f44cddc2fa9aaa5ac9976d886984dd3fdeeb9a6b5d6f70c97",
+      "sha256_versions": [
+        "bd983ee5b673522f44cddc2fa9aaa5ac9976d886984dd3fdeeb9a6b5d6f70c97"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0019.bin",
+      "size": 46621,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "19",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3cc0975e22295cfd4fa0d3d258851f6be70eb4dd1758d7baa6c81877ea6efeb4",
+      "sha256_versions": [
+        "3cc0975e22295cfd4fa0d3d258851f6be70eb4dd1758d7baa6c81877ea6efeb4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0020.bin",
+      "size": 20437,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "20",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "4b4e9310551e0d496f6223e0a70c27d63133fb47adb903a02ffafc4dcb90de2f",
+      "sha256_versions": [
+        "4b4e9310551e0d496f6223e0a70c27d63133fb47adb903a02ffafc4dcb90de2f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0021.bin",
+      "size": 33734,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "21",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c3fee6dea712ceb72b366da3c702bae90f04b477cdf202dae3d13630052b8ea0",
+      "sha256_versions": [
+        "c3fee6dea712ceb72b366da3c702bae90f04b477cdf202dae3d13630052b8ea0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0022.bin",
+      "size": 30199,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "22",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5710de1846ff9f86381963535c3590176f0dfaf602ee97fa9082345ac22c7a14",
+      "sha256_versions": [
+        "5710de1846ff9f86381963535c3590176f0dfaf602ee97fa9082345ac22c7a14"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0023.bin",
+      "size": 16469,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "23",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "61136d507ff88842b6b007ac14c100a30526cf500ac2fe39f2b9f105712480ef",
+      "sha256_versions": [
+        "61136d507ff88842b6b007ac14c100a30526cf500ac2fe39f2b9f105712480ef"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0024.bin",
+      "size": 65054,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "24",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "728be654a368fc965d8b3c197d87a491161431c4349f76094e5516b410372a1d",
+      "sha256_versions": [
+        "728be654a368fc965d8b3c197d87a491161431c4349f76094e5516b410372a1d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0025.bin",
+      "size": 10745,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "25",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "a1b8ee9173b237ace474a5dddd7e2785fd5b5f3463b1958679edaee59e7ffeab",
+      "sha256_versions": [
+        "a1b8ee9173b237ace474a5dddd7e2785fd5b5f3463b1958679edaee59e7ffeab"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0026.bin",
+      "size": 30730,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "26",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "e1d6571751d2c6074869f8cc654b3eb44d70f5b9f6d133f26c1c988ba580f069",
+      "sha256_versions": [
+        "e1d6571751d2c6074869f8cc654b3eb44d70f5b9f6d133f26c1c988ba580f069"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0027.bin",
+      "size": 21100,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "27",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "383f92c05b127f92cade841bb31bfd89e75b9c15bd6b7b6311ce507e5e9a63c4",
+      "sha256_versions": [
+        "383f92c05b127f92cade841bb31bfd89e75b9c15bd6b7b6311ce507e5e9a63c4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0028.bin",
+      "size": 19015,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "28",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "8765cffbfeda5839b1425016010d2cdeb9f948dbf5dc7c38f5554bebd847c142",
+      "sha256_versions": [
+        "8765cffbfeda5839b1425016010d2cdeb9f948dbf5dc7c38f5554bebd847c142"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0029.bin",
+      "size": 42997,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "29",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "df43439c84058aaac62ba494647e932995521d8e327ae130a26e46f365c43a12",
+      "sha256_versions": [
+        "df43439c84058aaac62ba494647e932995521d8e327ae130a26e46f365c43a12"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0030.bin",
+      "size": 15338,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "30",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "e64527ada71c3a2cf2af3e9445c53fdd08abf89d8b560371ca49d6529463d433",
+      "sha256_versions": [
+        "e64527ada71c3a2cf2af3e9445c53fdd08abf89d8b560371ca49d6529463d433"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0031.bin",
+      "size": 54768,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "31",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "01e8eb2ae1ffec19d80441132c852f9c3106a7258d4694594bc057c485cd2309",
+      "sha256_versions": [
+        "01e8eb2ae1ffec19d80441132c852f9c3106a7258d4694594bc057c485cd2309"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0032.bin",
+      "size": 38754,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "32",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5318b42b9516aeff271d1e53567ac65cd56f2e8fb38ddafdfa18b3efe0d119b9",
+      "sha256_versions": [
+        "5318b42b9516aeff271d1e53567ac65cd56f2e8fb38ddafdfa18b3efe0d119b9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0033.bin",
+      "size": 1297,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "33",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "52686ff6673714a6d6dd35cff8da47ac704eab4e838af648c8b4b0cf5ed8d3b4",
+      "sha256_versions": [
+        "52686ff6673714a6d6dd35cff8da47ac704eab4e838af648c8b4b0cf5ed8d3b4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0034.bin",
+      "size": 51628,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "34",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "2c87abcece503a229c36b11c7f259e974651b82b24c6260d7b8f68a96247f16c",
+      "sha256_versions": [
+        "2c87abcece503a229c36b11c7f259e974651b82b24c6260d7b8f68a96247f16c"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0035.bin",
+      "size": 21439,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "35",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "bfcc769423cb216889c5a550fc06c05133c71316241c23634fdd91b6924b0ae9",
+      "sha256_versions": [
+        "c30d9f58c7a3c66acec358303c3f30366810f42356e315a6d4bbf9f3c2278495",
+        "810adaba2e6030a754098977c028f94574a7ce613e49a757fe3666b8f0c7af2b",
+        "bfcc769423cb216889c5a550fc06c05133c71316241c23634fdd91b6924b0ae9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0036.bin",
+      "size": 11498,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "36",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "236ac68af18f229cc70da3b6bc088597a2396c46c5a9175b7d23f55ff74822f5",
+      "sha256_versions": [
+        "236ac68af18f229cc70da3b6bc088597a2396c46c5a9175b7d23f55ff74822f5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0037.bin",
+      "size": 58310,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "37",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5791f97242bd6d7b8962ca47528c0141c923c7a390d1e9f9b56bcb696cc0c76e",
+      "sha256_versions": [
+        "5791f97242bd6d7b8962ca47528c0141c923c7a390d1e9f9b56bcb696cc0c76e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0038.bin",
+      "size": 12856,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "38",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "475d929ca67734bd7a9d49a3c293f79ee9a8a1b0424d92450bef4bfae7a1cb4f",
+      "sha256_versions": [
+        "475d929ca67734bd7a9d49a3c293f79ee9a8a1b0424d92450bef4bfae7a1cb4f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0039.bin",
+      "size": 44967,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "39",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c10b386ceded3c4841fa5bd2754840441382ca5bdaa287e6319441acee4eff48",
+      "sha256_versions": [
+        "c10b386ceded3c4841fa5bd2754840441382ca5bdaa287e6319441acee4eff48"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0040.bin",
+      "size": 23517,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "40",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "6d7ae0a595f4d273a04fc6e3df1bc41378d9f1fab9695c6f55dcc042cdb57919",
+      "sha256_versions": [
+        "6d7ae0a595f4d273a04fc6e3df1bc41378d9f1fab9695c6f55dcc042cdb57919"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0041.bin",
+      "size": 11060,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "41",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7ffa544da043c6114312976aa4bd3675facf0c3317d52810264839853c9dbd6f",
+      "sha256_versions": [
+        "7ffa544da043c6114312976aa4bd3675facf0c3317d52810264839853c9dbd6f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0042.bin",
+      "size": 64053,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "42",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3d214c561fa4c5a491fb2145750eeee52b7f56d0a965ca4788c58b4131327550",
+      "sha256_versions": [
+        "3d214c561fa4c5a491fb2145750eeee52b7f56d0a965ca4788c58b4131327550"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0043.bin",
+      "size": 19367,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "43",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "11d29a5ae50d6f36464ffdc8524668c1430f0e6cb45616ef20bf25619f530ca7",
+      "sha256_versions": [
+        "11d29a5ae50d6f36464ffdc8524668c1430f0e6cb45616ef20bf25619f530ca7"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0044.bin",
+      "size": 52180,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "44",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d54685060c07d2e4f3ce9f3b6f0ec6651eabf3b6a7c9e45678d768bfe784b8d8",
+      "sha256_versions": [
+        "d54685060c07d2e4f3ce9f3b6f0ec6651eabf3b6a7c9e45678d768bfe784b8d8"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0045.bin",
+      "size": 52859,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "45",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "92548da1ad610cb7c79ce73c7e818ffcdbb9a2aceafcfd806f51957bc5b9a6d0",
+      "sha256_versions": [
+        "92548da1ad610cb7c79ce73c7e818ffcdbb9a2aceafcfd806f51957bc5b9a6d0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0046.bin",
+      "size": 13540,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "46",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "eb66f50761dd71eb01cfcdd8ab060d140057b7d1240f82c64142232124eb624d",
+      "sha256_versions": [
+        "eb66f50761dd71eb01cfcdd8ab060d140057b7d1240f82c64142232124eb624d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0047.bin",
+      "size": 53143,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "47",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "1c85b283409c47f19a87880b7ec5bc7cc86839c6e191e74fbd90c17fab13bb61",
+      "sha256_versions": [
+        "1c85b283409c47f19a87880b7ec5bc7cc86839c6e191e74fbd90c17fab13bb61"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0048.bin",
+      "size": 34754,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "48",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ba73dbeee56250f15a4c9b752bdf42765de04b4c7f41262267e3a53c6629720d",
+      "sha256_versions": [
+        "ba73dbeee56250f15a4c9b752bdf42765de04b4c7f41262267e3a53c6629720d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0049.bin",
+      "size": 60602,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "49",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "2fa93502010640b019b877acbc1f5e024dd03bc34e728be06ad81ca4ffec9935",
+      "sha256_versions": [
+        "2fa93502010640b019b877acbc1f5e024dd03bc34e728be06ad81ca4ffec9935"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0050.bin",
+      "size": 26075,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "50",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "3f4e5caa657bad44a05efb1f7efd9b96087945e3557f394d6bf9f68de32feb33",
+      "sha256_versions": [
+        "3f4e5caa657bad44a05efb1f7efd9b96087945e3557f394d6bf9f68de32feb33"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0051.bin",
+      "size": 57985,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "51",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3496fc658a3c35a6be0cf94cc91d15ce624137c25ef3516259a3926f217e8105",
+      "sha256_versions": [
+        "3496fc658a3c35a6be0cf94cc91d15ce624137c25ef3516259a3926f217e8105"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0052.bin",
+      "size": 49915,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "52",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "43006ab8666fa07a3dfddbeb273f69fd2717debddce9b5950883156288d029bf",
+      "sha256_versions": [
+        "43006ab8666fa07a3dfddbeb273f69fd2717debddce9b5950883156288d029bf"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0053.bin",
+      "size": 7428,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "53",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fdb2de2c0516c94fa4ac579cfc0a9da11e101005a4ebe346ab3e11e645f1f76a",
+      "sha256_versions": [
+        "fdb2de2c0516c94fa4ac579cfc0a9da11e101005a4ebe346ab3e11e645f1f76a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0054.bin",
+      "size": 38820,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "54",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3766b90bcaa54ffb15e4c9fd8a292e82cfb2fb0b3c92af93681e7814d89c634b",
+      "sha256_versions": [
+        "3766b90bcaa54ffb15e4c9fd8a292e82cfb2fb0b3c92af93681e7814d89c634b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0055.bin",
+      "size": 57406,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "55",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9dcff138b086661c53e17b12b610fa9f424fac6ba55425c2ee273ac803c39040",
+      "sha256_versions": [
+        "9dcff138b086661c53e17b12b610fa9f424fac6ba55425c2ee273ac803c39040"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0056.bin",
+      "size": 45559,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "56",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3852b99c36745485dee3f4e64837e51f96e49cb2125bf335698879a54a9fbfb0",
+      "sha256_versions": [
+        "3852b99c36745485dee3f4e64837e51f96e49cb2125bf335698879a54a9fbfb0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0057.bin",
+      "size": 42203,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "57",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "cbbb02e178a2b97d8180ca9e55de706fcfdf93da5e5d0c2d3cdb3a95e832bd99",
+      "sha256_versions": [
+        "cbbb02e178a2b97d8180ca9e55de706fcfdf93da5e5d0c2d3cdb3a95e832bd99"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0058.bin",
+      "size": 2299,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "58",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "a461d6f72a6cdb638d1d1add7bde36f63651310eee88ea8b71b87c07eb28f8ec",
+      "sha256_versions": [
+        "a461d6f72a6cdb638d1d1add7bde36f63651310eee88ea8b71b87c07eb28f8ec"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0059.bin",
+      "size": 58711,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "59",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "414398d6b2bed393c05234290e86dfdba594a094fc1949af5a37b33c894ef97c",
+      "sha256_versions": [
+        "414398d6b2bed393c05234290e86dfdba594a094fc1949af5a37b33c894ef97c"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0060.bin",
+      "size": 12582912,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "60",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "af57b3ed700a79c77133df77fcc8b70248adfdc67b423d5c4b320a1ee426f14d",
+      "sha256_versions": [
+        "af57b3ed700a79c77133df77fcc8b70248adfdc67b423d5c4b320a1ee426f14d"
+      ],
+      "multipart": true
+    },
+    {
+      "key": "data/processed/file-0061.bin",
+      "size": 42693,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "61",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "08cf3b58f7e916f4597cb73fb06c3d1c4d9998033fcad95534fb678e6262b8a2",
+      "sha256_versions": [
+        "08cf3b58f7e916f4597cb73fb06c3d1c4d9998033fcad95534fb678e6262b8a2"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0062.bin",
+      "size": 34144,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "62",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c6e20de6bc1f83bc65e29d4353d76aaabcdd1ede56815a81ef0adeb946efa8c6",
+      "sha256_versions": [
+        "c6e20de6bc1f83bc65e29d4353d76aaabcdd1ede56815a81ef0adeb946efa8c6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0063.bin",
+      "size": 57019,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "63",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "97b021d54922a23a6d3d1a788f3510b8a17c4f37751dd28b1e61b2cb1bcc1244",
+      "sha256_versions": [
+        "97b021d54922a23a6d3d1a788f3510b8a17c4f37751dd28b1e61b2cb1bcc1244"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0064.bin",
+      "size": 11988,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "64",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d9c75987db8c3a13d43d5f335c2088e13e1c9d4766dec30ca66e71af4e363959",
+      "sha256_versions": [
+        "d9c75987db8c3a13d43d5f335c2088e13e1c9d4766dec30ca66e71af4e363959"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0065.bin",
+      "size": 34553,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "65",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "abdb113dd5afb3c1e68e75190ff8c86f488e666ef55a788bf3bc134e23c41a3e",
+      "sha256_versions": [
+        "811524e5350a17a263c7ca0ea88dd2b682ccd05ba2168c3806fb2fa805140bf4",
+        "811679d625cbe39c5fda1e26d9a61a34b29fcf71ab44222cf676bafdc0ce7abc",
+        "abdb113dd5afb3c1e68e75190ff8c86f488e666ef55a788bf3bc134e23c41a3e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0066.bin",
+      "size": 21435,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "66",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "10466e436c92fd7f360c7e92bb9512ab5ed152f1abe0014bd8831621d75d054e",
+      "sha256_versions": [
+        "10466e436c92fd7f360c7e92bb9512ab5ed152f1abe0014bd8831621d75d054e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0067.bin",
+      "size": 21888,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "67",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fc80bd9b3d1069996bd8abcd439ecbd61ca4487f10cdcf86bb9f590315a6689e",
+      "sha256_versions": [
+        "fc80bd9b3d1069996bd8abcd439ecbd61ca4487f10cdcf86bb9f590315a6689e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0068.bin",
+      "size": 45145,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "68",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b6e49ffd1a67c4ce7085d4905858253a6354545ea2614d40694ede5b57506cdb",
+      "sha256_versions": [
+        "b6e49ffd1a67c4ce7085d4905858253a6354545ea2614d40694ede5b57506cdb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0069.bin",
+      "size": 39666,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "69",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9f073854af813af3d69c2a453207e0c8b3b1bc9a6f6e0f4286e477841127bc79",
+      "sha256_versions": [
+        "9f073854af813af3d69c2a453207e0c8b3b1bc9a6f6e0f4286e477841127bc79"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0070.bin",
+      "size": 47693,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "70",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "2d346d160d60fe0035ab60132c8cee9c40f9e1950f88ba01dd2fac78387899dd",
+      "sha256_versions": [
+        "2d346d160d60fe0035ab60132c8cee9c40f9e1950f88ba01dd2fac78387899dd"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0071.bin",
+      "size": 36089,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "71",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "8d19e8f2eda1996329d9bad14adadde5046fcd610f54c8bd0ee0e99bf82dd838",
+      "sha256_versions": [
+        "8d19e8f2eda1996329d9bad14adadde5046fcd610f54c8bd0ee0e99bf82dd838"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0072.bin",
+      "size": 62842,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "72",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5918bc97a753c7c02fd9a3e79e4c0ca3e44462ea9f7b007db5aab0e68a8b6526",
+      "sha256_versions": [
+        "5918bc97a753c7c02fd9a3e79e4c0ca3e44462ea9f7b007db5aab0e68a8b6526"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0073.bin",
+      "size": 53970,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "73",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "546899e2f4967099b50c7ae6e58f8a65290e9ddd89035da5c7557c983650af9b",
+      "sha256_versions": [
+        "546899e2f4967099b50c7ae6e58f8a65290e9ddd89035da5c7557c983650af9b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0074.bin",
+      "size": 38719,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "74",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "6cd642f0f2270bbd604115844c5501c1d169a179375e29a9293d31ddd8bca3a2",
+      "sha256_versions": [
+        "6cd642f0f2270bbd604115844c5501c1d169a179375e29a9293d31ddd8bca3a2"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0075.bin",
+      "size": 48706,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "75",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "16199ef4fea1b505e89eef85fea1b9529a67bc020b668f2700578a23e4dc2777",
+      "sha256_versions": [
+        "16199ef4fea1b505e89eef85fea1b9529a67bc020b668f2700578a23e4dc2777"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0076.bin",
+      "size": 63747,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "76",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "746fd6e6a6a4c46f7a652a7f8be22ebc451f02610a5bb9fb7e89d2307eea8215",
+      "sha256_versions": [
+        "746fd6e6a6a4c46f7a652a7f8be22ebc451f02610a5bb9fb7e89d2307eea8215"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0077.bin",
+      "size": 3721,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "77",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "43b8606358f34f4932a4fa5a3dccbbf6854a922d78794008097dc8eb958f12fe",
+      "sha256_versions": [
+        "43b8606358f34f4932a4fa5a3dccbbf6854a922d78794008097dc8eb958f12fe"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0078.bin",
+      "size": 24947,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "78",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7d46c9c5f23f0bb5b2e3fa91e7e3220b60e2119b2fd36006da519d8fd656b610",
+      "sha256_versions": [
+        "7d46c9c5f23f0bb5b2e3fa91e7e3220b60e2119b2fd36006da519d8fd656b610"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0079.bin",
+      "size": 23752,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "79",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d58141eba2f875366a7d4a7a2893aa7c6d50ad39dfe6e72128a91378c340be31",
+      "sha256_versions": [
+        "d58141eba2f875366a7d4a7a2893aa7c6d50ad39dfe6e72128a91378c340be31"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0080.bin",
+      "size": 1747,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "80",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "e8f2beb4c80bd2d2984ba09f64c6ae5bb2a83779cf37b6c6f3951f65ac29df49",
+      "sha256_versions": [
+        "e8f2beb4c80bd2d2984ba09f64c6ae5bb2a83779cf37b6c6f3951f65ac29df49"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0081.bin",
+      "size": 19233,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "81",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b0278ab6f89d4f0f92958b57a406c961f8b5f8d4ae1328dec0a1a9f62b482c84",
+      "sha256_versions": [
+        "b0278ab6f89d4f0f92958b57a406c961f8b5f8d4ae1328dec0a1a9f62b482c84"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0082.bin",
+      "size": 53774,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "82",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5b2cc18976acf3794f9c64d67aa73665ad02fe568de39d8b1cc9d2f888bb7a09",
+      "sha256_versions": [
+        "5b2cc18976acf3794f9c64d67aa73665ad02fe568de39d8b1cc9d2f888bb7a09"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0083.bin",
+      "size": 36318,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "83",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "72a2154d8a937b979cc8f20b08111b60012bfa4518c44c8ff58a70aa44d53029",
+      "sha256_versions": [
+        "72a2154d8a937b979cc8f20b08111b60012bfa4518c44c8ff58a70aa44d53029"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0084.bin",
+      "size": 57047,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "84",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "137e22bb1a51f85a891328574edf3abe502b54dbca0ef0491cab2e4a0a727085",
+      "sha256_versions": [
+        "137e22bb1a51f85a891328574edf3abe502b54dbca0ef0491cab2e4a0a727085"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0085.bin",
+      "size": 58125,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "85",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "83ca7509b9e9bb5a643997b3865cdb231ef3f427d4110d2c1adcc4ddc9a39cbb",
+      "sha256_versions": [
+        "83ca7509b9e9bb5a643997b3865cdb231ef3f427d4110d2c1adcc4ddc9a39cbb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0086.bin",
+      "size": 24330,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "86",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "8f10cf593b83a2f4db8703652b34c050d3318bf7ec57e623b6a0e1f1e9fdef76",
+      "sha256_versions": [
+        "8f10cf593b83a2f4db8703652b34c050d3318bf7ec57e623b6a0e1f1e9fdef76"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0087.bin",
+      "size": 42280,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "87",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3a3cda3730894e546578cfae711d4cf31e3242a98c4453fb5a84519f0fe51b16",
+      "sha256_versions": [
+        "3a3cda3730894e546578cfae711d4cf31e3242a98c4453fb5a84519f0fe51b16"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0088.bin",
+      "size": 43682,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "88",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "93c8158765c511b755e0a50095da9bcaf1a0cd941285d242c0afeae0e5d19d02",
+      "sha256_versions": [
+        "93c8158765c511b755e0a50095da9bcaf1a0cd941285d242c0afeae0e5d19d02"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0089.bin",
+      "size": 65038,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "89",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d5fe659da8f84e7e56e5077d75ca87a80c5a012e97dafd5864f005784ffa626d",
+      "sha256_versions": [
+        "d5fe659da8f84e7e56e5077d75ca87a80c5a012e97dafd5864f005784ffa626d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0090.bin",
+      "size": 33813,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "90",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "9d0b199845323916b5210d38f4ae5e516363920747cbbb0f90eac94ab6246113",
+      "sha256_versions": [
+        "9d0b199845323916b5210d38f4ae5e516363920747cbbb0f90eac94ab6246113"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0091.bin",
+      "size": 6025,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "91",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3e6a99bcea9a405eebc5ddad92646609b472f367427e9aa565941eb6177c9e47",
+      "sha256_versions": [
+        "3e6a99bcea9a405eebc5ddad92646609b472f367427e9aa565941eb6177c9e47"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0092.bin",
+      "size": 47745,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "92",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "90c1649cf8afe35d3fe676e436c1a14c0d8f91f7ed46ddd0b7bebcbf94c5d7b5",
+      "sha256_versions": [
+        "90c1649cf8afe35d3fe676e436c1a14c0d8f91f7ed46ddd0b7bebcbf94c5d7b5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0093.bin",
+      "size": 48193,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "93",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "4a26bfe637a0a85c8207efecf63bc7b06941146f6c7848ae6bc1731fb10823e1",
+      "sha256_versions": [
+        "4a26bfe637a0a85c8207efecf63bc7b06941146f6c7848ae6bc1731fb10823e1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0094.bin",
+      "size": 63483,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "94",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "52ccd75f88d0a457e6417f70153f8d3b4773a64368d1947982847944b2c361fb",
+      "sha256_versions": [
+        "52ccd75f88d0a457e6417f70153f8d3b4773a64368d1947982847944b2c361fb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0095.bin",
+      "size": 41183,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "95",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "392901389c6f143777299af2b82bf4b59338acc2a7fa2a78e736b492a9d767fe",
+      "sha256_versions": [
+        "f52c2c770f931e03de5061d31c414721e20ee528cbb060a0c55695e8e99df2a4",
+        "a84556bbf64e252abb4e9499832def0496ff5f98b035dbd47129f2018e1ce87a",
+        "392901389c6f143777299af2b82bf4b59338acc2a7fa2a78e736b492a9d767fe"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0096.bin",
+      "size": 36164,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "96",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "0816040afcad03d18a045dd2e7e68f7601eb136a6d445aa7d6d9e11b5fcf4246",
+      "sha256_versions": [
+        "0816040afcad03d18a045dd2e7e68f7601eb136a6d445aa7d6d9e11b5fcf4246"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0097.bin",
+      "size": 61458,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "97",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9eb94c820546f4fee73929cd73c14dcc03d81a068da1d57fa9a25dd8677f08a5",
+      "sha256_versions": [
+        "9eb94c820546f4fee73929cd73c14dcc03d81a068da1d57fa9a25dd8677f08a5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0098.bin",
+      "size": 39051,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "98",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fdfce2855212547037423e61081992bff117616a69e72c67fa23dd42fe7017bb",
+      "sha256_versions": [
+        "fdfce2855212547037423e61081992bff117616a69e72c67fa23dd42fe7017bb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0099.bin",
+      "size": 42619,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "99",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "015d40f54c10e1dc71dda623fd8c4ee16fcfe2461d0b9036e4a7f7fb97ea931b",
+      "sha256_versions": [
+        "015d40f54c10e1dc71dda623fd8c4ee16fcfe2461d0b9036e4a7f7fb97ea931b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0100.bin",
+      "size": 28080,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "100",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "61ee5cc2744ab002b69b2988748ffd1afd5fbd837d1abc1b3bd9ba24405a9d73",
+      "sha256_versions": [
+        "61ee5cc2744ab002b69b2988748ffd1afd5fbd837d1abc1b3bd9ba24405a9d73"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0101.bin",
+      "size": 4502,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "101",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "caf6afdbc44ce23a9d8671ee1c666241a696199f6b7f477a7fd14770a3966b5a",
+      "sha256_versions": [
+        "caf6afdbc44ce23a9d8671ee1c666241a696199f6b7f477a7fd14770a3966b5a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0102.bin",
+      "size": 30626,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "102",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "67f47a48fe8626fa8855d3fbaa6f9ddb3954af66a0c9a03dd0432d9c344192d3",
+      "sha256_versions": [
+        "67f47a48fe8626fa8855d3fbaa6f9ddb3954af66a0c9a03dd0432d9c344192d3"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0103.bin",
+      "size": 24800,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "103",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "013bf7080d3a5ff50b5f541267224c3b78d76db49b8ee42344861610a676325f",
+      "sha256_versions": [
+        "013bf7080d3a5ff50b5f541267224c3b78d76db49b8ee42344861610a676325f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0104.bin",
+      "size": 47057,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "104",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "e9bfc092bcf17e684431d95dea9198664d9a097905d7d0da0ed90edcab02edf1",
+      "sha256_versions": [
+        "e9bfc092bcf17e684431d95dea9198664d9a097905d7d0da0ed90edcab02edf1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0105.bin",
+      "size": 27643,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "105",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f06d877c64f7cc4c542b318e4de9b866384c6ff94250cf8fe790343bae38471b",
+      "sha256_versions": [
+        "f06d877c64f7cc4c542b318e4de9b866384c6ff94250cf8fe790343bae38471b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0106.bin",
+      "size": 15483,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "106",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b91b9e42058f5987852fed9470ffb851d02410fa0b64cc189415e36b1e851488",
+      "sha256_versions": [
+        "b91b9e42058f5987852fed9470ffb851d02410fa0b64cc189415e36b1e851488"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0107.bin",
+      "size": 15393,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "107",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "0c824ca1d0cf5950ba92ef12cc3c3477c3f83f756bbe0c345cb235a31688908e",
+      "sha256_versions": [
+        "0c824ca1d0cf5950ba92ef12cc3c3477c3f83f756bbe0c345cb235a31688908e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0108.bin",
+      "size": 22818,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "108",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "70fb452084b4b0af706bd1702d0aa5f39c792d627cd741940b0f4033f8bbbf51",
+      "sha256_versions": [
+        "70fb452084b4b0af706bd1702d0aa5f39c792d627cd741940b0f4033f8bbbf51"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0109.bin",
+      "size": 27591,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "109",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "6b5c1b4ab37c663b07b65c9f572a53ba756b23b178b6aad8340c2ca599f16ecf",
+      "sha256_versions": [
+        "6b5c1b4ab37c663b07b65c9f572a53ba756b23b178b6aad8340c2ca599f16ecf"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0110.bin",
+      "size": 28036,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "110",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "1510006a03f77470a09d439dcee5a985289e9a9cc70370d4f273cc91c47ab5f9",
+      "sha256_versions": [
+        "1510006a03f77470a09d439dcee5a985289e9a9cc70370d4f273cc91c47ab5f9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0111.bin",
+      "size": 36800,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "111",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "377ee082840c2e04541443ecf202aef593eebf586407f0a6bf5466e12d9d3174",
+      "sha256_versions": [
+        "377ee082840c2e04541443ecf202aef593eebf586407f0a6bf5466e12d9d3174"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0112.bin",
+      "size": 62334,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "112",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "06cab46049eabb766585d2500ffa841d5d18e5abfdcb85a7eec7b3dc76337b9a",
+      "sha256_versions": [
+        "06cab46049eabb766585d2500ffa841d5d18e5abfdcb85a7eec7b3dc76337b9a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0113.bin",
+      "size": 36658,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "113",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c14f662c0797b605fee3215a2fcf2a9395f17fcac4bf8c0f853100c2131d54e0",
+      "sha256_versions": [
+        "c14f662c0797b605fee3215a2fcf2a9395f17fcac4bf8c0f853100c2131d54e0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0114.bin",
+      "size": 54566,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "114",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5b7fc590897425d8af98ba6476a32d19d05586de21ee2bf830090ea4459f92b6",
+      "sha256_versions": [
+        "5b7fc590897425d8af98ba6476a32d19d05586de21ee2bf830090ea4459f92b6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0115.bin",
+      "size": 37581,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "115",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "4389f939f8244c4d224758e9ac9f58416614269969d7896a3c418b043f2154fd",
+      "sha256_versions": [
+        "4389f939f8244c4d224758e9ac9f58416614269969d7896a3c418b043f2154fd"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0116.bin",
+      "size": 61275,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "116",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b119fdb21e2ce9c40e2932afb005490be344369ce1203f36c79df02399ac9f95",
+      "sha256_versions": [
+        "b119fdb21e2ce9c40e2932afb005490be344369ce1203f36c79df02399ac9f95"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0117.bin",
+      "size": 21939,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "117",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "77c615300443e5598614c8ed692257192fdff79c7239ebe6b26c0b619cbc79da",
+      "sha256_versions": [
+        "77c615300443e5598614c8ed692257192fdff79c7239ebe6b26c0b619cbc79da"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0118.bin",
+      "size": 27798,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "118",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b9246cf4b9b146fe645d67fa8ce37c494ca2208ded07128a581925721ddab072",
+      "sha256_versions": [
+        "b9246cf4b9b146fe645d67fa8ce37c494ca2208ded07128a581925721ddab072"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0119.bin",
+      "size": 36585,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "119",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5f520b824d2bf44e1737cbc7c66485ad7a334eb7117c3fc1df3627df14c3b623",
+      "sha256_versions": [
+        "5f520b824d2bf44e1737cbc7c66485ad7a334eb7117c3fc1df3627df14c3b623"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0120.bin",
+      "size": 12582912,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "120",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "76d2efdd6b4ebf55a418b1b795929ab7ab3ffb5cb2e8746ae5bd27e4dba4fde0",
+      "sha256_versions": [
+        "76d2efdd6b4ebf55a418b1b795929ab7ab3ffb5cb2e8746ae5bd27e4dba4fde0"
+      ],
+      "multipart": true
+    },
+    {
+      "key": "docs/2026/q4/file-0121.bin",
+      "size": 7683,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "121",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "857cd2c6746cdd9606d8a079ac0aaec04b9fefd67a1354cd97c19c2681393208",
+      "sha256_versions": [
+        "857cd2c6746cdd9606d8a079ac0aaec04b9fefd67a1354cd97c19c2681393208"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0122.bin",
+      "size": 25449,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "122",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b5bb6981ff6206af1d45b39107b4669e8017ddfa0c5e56f110a2e9aefd2cbee4",
+      "sha256_versions": [
+        "b5bb6981ff6206af1d45b39107b4669e8017ddfa0c5e56f110a2e9aefd2cbee4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0123.bin",
+      "size": 64734,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "123",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "4f5ddd9294a0688ad4237b51ea865e7293eae43965d71d5a5e888784d4524944",
+      "sha256_versions": [
+        "4f5ddd9294a0688ad4237b51ea865e7293eae43965d71d5a5e888784d4524944"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0124.bin",
+      "size": 57851,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "124",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "29caa8658a6c957ed3c1977931bc0cefe93a95bd0eeb1666e662c76fd3432cbf",
+      "sha256_versions": [
+        "29caa8658a6c957ed3c1977931bc0cefe93a95bd0eeb1666e662c76fd3432cbf"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0125.bin",
+      "size": 28597,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "125",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "0752ebc273a49d48e2dd6449b47f4ddf13ec85aaadaca99cf5b63978c35c96e0",
+      "sha256_versions": [
+        "5f0d931328392d5a00700a244470e96e137f2bd3aa3be6d20014b755cc99edd7",
+        "79a13bf7b78295099b6c82d1c344bea32be2e560bebf01aaebe79d231b961e3c",
+        "0752ebc273a49d48e2dd6449b47f4ddf13ec85aaadaca99cf5b63978c35c96e0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0126.bin",
+      "size": 15809,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "126",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3fbd74e936a95d9394890e7c4172fcede949c19e1b65cf400f062ff7235e02c3",
+      "sha256_versions": [
+        "3fbd74e936a95d9394890e7c4172fcede949c19e1b65cf400f062ff7235e02c3"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0127.bin",
+      "size": 32032,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "127",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f0e7a6765ee5682fe2a20d4fcf565124178c15d7f441bf6ce571ec43d6ceaa10",
+      "sha256_versions": [
+        "f0e7a6765ee5682fe2a20d4fcf565124178c15d7f441bf6ce571ec43d6ceaa10"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0128.bin",
+      "size": 17822,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "128",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "30c4bb50c02bcbcb01c08ba57a5167ed9009f129946a29a45a87614e73f61df2",
+      "sha256_versions": [
+        "30c4bb50c02bcbcb01c08ba57a5167ed9009f129946a29a45a87614e73f61df2"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0129.bin",
+      "size": 14540,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "129",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "87972e2265132c78a088ed194ca8340fde6a3371812a170b541253797bdea91f",
+      "sha256_versions": [
+        "87972e2265132c78a088ed194ca8340fde6a3371812a170b541253797bdea91f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0130.bin",
+      "size": 46177,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "130",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "68084da5b0c09546e1045df9bfed1c01245579b88dccee23f7275574c78f85e9",
+      "sha256_versions": [
+        "68084da5b0c09546e1045df9bfed1c01245579b88dccee23f7275574c78f85e9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0131.bin",
+      "size": 54786,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "131",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ee5d36e6a46105ddd055239bd5527a8ed99025c0f43253a61e3c266d748cca8d",
+      "sha256_versions": [
+        "ee5d36e6a46105ddd055239bd5527a8ed99025c0f43253a61e3c266d748cca8d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0132.bin",
+      "size": 16142,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "132",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "13244a9d0b34884923df154491008c13e67dc04c6c4f5428a73e0c66c99ebc57",
+      "sha256_versions": [
+        "13244a9d0b34884923df154491008c13e67dc04c6c4f5428a73e0c66c99ebc57"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0133.bin",
+      "size": 12196,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "133",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "6338be33aecb644f55028f7cbf3e4e38d70116305948a2431d406004bba30645",
+      "sha256_versions": [
+        "6338be33aecb644f55028f7cbf3e4e38d70116305948a2431d406004bba30645"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0134.bin",
+      "size": 9087,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "134",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "82b08d2b5f12caf49486ec33e28a38f0a754be7573dcd9c2107f077c4a6dc204",
+      "sha256_versions": [
+        "82b08d2b5f12caf49486ec33e28a38f0a754be7573dcd9c2107f077c4a6dc204"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0135.bin",
+      "size": 61384,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "135",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "760df151418b5ae63216d8c1822a0a3b0823faf33af47994cfba96b65f6e2477",
+      "sha256_versions": [
+        "760df151418b5ae63216d8c1822a0a3b0823faf33af47994cfba96b65f6e2477"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0136.bin",
+      "size": 2106,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "136",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "910d23767e75933466e01252d19623b538aadf66e19b8e9a19b90838bd5fe5c6",
+      "sha256_versions": [
+        "910d23767e75933466e01252d19623b538aadf66e19b8e9a19b90838bd5fe5c6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0137.bin",
+      "size": 22470,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "137",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "03cfd41f8cb73edf1b19fb5b6a836563a58807be55da2440657e8a4a984f589c",
+      "sha256_versions": [
+        "03cfd41f8cb73edf1b19fb5b6a836563a58807be55da2440657e8a4a984f589c"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0138.bin",
+      "size": 61459,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "138",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "51ad7cb80764b552e33d72032f3ec582ed3cf79e5d0755098732c94d541cd572",
+      "sha256_versions": [
+        "51ad7cb80764b552e33d72032f3ec582ed3cf79e5d0755098732c94d541cd572"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0139.bin",
+      "size": 57393,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "139",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "08745e52608b848f70f9a3019317d522aecb40ded34d1cfa6ef0905172f97e53",
+      "sha256_versions": [
+        "08745e52608b848f70f9a3019317d522aecb40ded34d1cfa6ef0905172f97e53"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0140.bin",
+      "size": 41931,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "140",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "96229713ad0712840d6b9f16a5772143b00dcad4b592fa1f139fd7b27579859d",
+      "sha256_versions": [
+        "96229713ad0712840d6b9f16a5772143b00dcad4b592fa1f139fd7b27579859d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0141.bin",
+      "size": 57922,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "141",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fc8f99297f3f624b44d8e08d1e68805cecb154d004846558c388fa8a1a58ed80",
+      "sha256_versions": [
+        "fc8f99297f3f624b44d8e08d1e68805cecb154d004846558c388fa8a1a58ed80"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0142.bin",
+      "size": 17294,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "142",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "0de64154fd70c73e6417e64772478742eb1b204337648eed54f711c5e2961f2d",
+      "sha256_versions": [
+        "0de64154fd70c73e6417e64772478742eb1b204337648eed54f711c5e2961f2d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0143.bin",
+      "size": 23463,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "143",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5f20487685e103971a10e4a52609d01c7737df74b116df391e7a89b53535c00d",
+      "sha256_versions": [
+        "5f20487685e103971a10e4a52609d01c7737df74b116df391e7a89b53535c00d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0144.bin",
+      "size": 42698,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "144",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "4469bef439f98923e1a0e2910796d1bf4cb9e6108d8c780089ae79b3ae5fc361",
+      "sha256_versions": [
+        "4469bef439f98923e1a0e2910796d1bf4cb9e6108d8c780089ae79b3ae5fc361"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0145.bin",
+      "size": 34446,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "145",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "30feef351ad73d6344a16a9466ab2b5cf0130ed351b3969f4815d4d19858b4c1",
+      "sha256_versions": [
+        "30feef351ad73d6344a16a9466ab2b5cf0130ed351b3969f4815d4d19858b4c1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0146.bin",
+      "size": 46766,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "146",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "37389d0d47b7e5da6116de69ae300d61952a4bf88e8c37ffdc140b0dd783f793",
+      "sha256_versions": [
+        "37389d0d47b7e5da6116de69ae300d61952a4bf88e8c37ffdc140b0dd783f793"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0147.bin",
+      "size": 14696,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "147",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "a4e22e44e1c5103d57ddc73e89d24e3ca614b9c76ae2835aa671d1aaaf2a7c8c",
+      "sha256_versions": [
+        "a4e22e44e1c5103d57ddc73e89d24e3ca614b9c76ae2835aa671d1aaaf2a7c8c"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0148.bin",
+      "size": 18895,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "148",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fc5e1b2fd518f8a91fb9e8353eb217114fb4f6620a44f634b82332b90ee835bd",
+      "sha256_versions": [
+        "fc5e1b2fd518f8a91fb9e8353eb217114fb4f6620a44f634b82332b90ee835bd"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0149.bin",
+      "size": 49023,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "149",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "1450bb72128bd13dd806a1eb18fba003a827c751dfdc53c87e2f5bee1e067ae6",
+      "sha256_versions": [
+        "1450bb72128bd13dd806a1eb18fba003a827c751dfdc53c87e2f5bee1e067ae6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0150.bin",
+      "size": 3219,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "150",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "4e3d0dc2d5ab75fce73a57496450afdbfe1d5c39e3cdbc0cc6765bdb6d5555a1",
+      "sha256_versions": [
+        "4e3d0dc2d5ab75fce73a57496450afdbfe1d5c39e3cdbc0cc6765bdb6d5555a1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0151.bin",
+      "size": 56375,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "151",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9560a3a21a9826c8a938869111193b0ccda948be96e7b72fb4d64b1762df1184",
+      "sha256_versions": [
+        "9560a3a21a9826c8a938869111193b0ccda948be96e7b72fb4d64b1762df1184"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0152.bin",
+      "size": 62290,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "152",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "95e26ab425a29227195d74e5cbf9c74fbde5419edcbca4c399306a0d7e8ef769",
+      "sha256_versions": [
+        "95e26ab425a29227195d74e5cbf9c74fbde5419edcbca4c399306a0d7e8ef769"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0153.bin",
+      "size": 39039,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "153",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "89afe48a795c1821de5a21b66b494d7a55edec5091eebed325ef31b1d04a0c99",
+      "sha256_versions": [
+        "89afe48a795c1821de5a21b66b494d7a55edec5091eebed325ef31b1d04a0c99"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0154.bin",
+      "size": 14646,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "154",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "cae2c5474af2125d14089844f14f5b05f6a90e6207b3722144e43c22bf34fff3",
+      "sha256_versions": [
+        "cae2c5474af2125d14089844f14f5b05f6a90e6207b3722144e43c22bf34fff3"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0155.bin",
+      "size": 34166,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "155",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "e540423adcff5274f47cc8c4b7125dff4e5f522749ccf43be62d98d0cc4c371d",
+      "sha256_versions": [
+        "8d95488050c72ac2554b69844a896f06acd78fa31d225c48a46874e644fe8883",
+        "5ba227738a34b397f1fa68d57cd1554119a96681ab364c142ede42eef2c43c2e",
+        "e540423adcff5274f47cc8c4b7125dff4e5f522749ccf43be62d98d0cc4c371d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0156.bin",
+      "size": 37455,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "156",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fa6521552ec6ceb520a2df860a1d81a3ff9aa7a53be5b284b573ec699887ca19",
+      "sha256_versions": [
+        "fa6521552ec6ceb520a2df860a1d81a3ff9aa7a53be5b284b573ec699887ca19"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0157.bin",
+      "size": 13328,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "157",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "244ca29e5f5c2fe7ac9df844e2ad41906147248fb82690e3c06e3e0195e98738",
+      "sha256_versions": [
+        "244ca29e5f5c2fe7ac9df844e2ad41906147248fb82690e3c06e3e0195e98738"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0158.bin",
+      "size": 49178,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "158",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "67a8ce1345bd52aada65294b44e74b7e318956c7cbc110044ab537a4ec619a48",
+      "sha256_versions": [
+        "67a8ce1345bd52aada65294b44e74b7e318956c7cbc110044ab537a4ec619a48"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0159.bin",
+      "size": 47400,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "159",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "17690debb4e38c85fd34f1b383af56c7b7d4b15b32d2657c97627e8fbc4055ef",
+      "sha256_versions": [
+        "17690debb4e38c85fd34f1b383af56c7b7d4b15b32d2657c97627e8fbc4055ef"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0160.bin",
+      "size": 49428,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "160",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "35ddd40fa76f54c347b045d16ca7e002c27ed06e4fffeb1f0bf7452867f37130",
+      "sha256_versions": [
+        "35ddd40fa76f54c347b045d16ca7e002c27ed06e4fffeb1f0bf7452867f37130"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0161.bin",
+      "size": 60411,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "161",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "2c726dc96d037646a98bb13051bdc117e1e08f26f3cded5b1da354b90aa750a4",
+      "sha256_versions": [
+        "2c726dc96d037646a98bb13051bdc117e1e08f26f3cded5b1da354b90aa750a4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0162.bin",
+      "size": 49415,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "162",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d3ad0e06895ba2beb78673a6231b5ee972bdcaffea3b5179bb460b45078cccbb",
+      "sha256_versions": [
+        "d3ad0e06895ba2beb78673a6231b5ee972bdcaffea3b5179bb460b45078cccbb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0163.bin",
+      "size": 31415,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "163",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3d370bd504d1ae0343e793c58b31e252842942c2390321adb8b954391d0ac8f0",
+      "sha256_versions": [
+        "3d370bd504d1ae0343e793c58b31e252842942c2390321adb8b954391d0ac8f0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0164.bin",
+      "size": 12740,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "164",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b1ecf2ad5318c533eb04e324ef92d0a7ac173f4f557657e578a362ccf89ea0ae",
+      "sha256_versions": [
+        "b1ecf2ad5318c533eb04e324ef92d0a7ac173f4f557657e578a362ccf89ea0ae"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0165.bin",
+      "size": 24023,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "165",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "2da591548967507eb4281acc1e61180bb746bcf0bde2711f84ddb4e42f864ac8",
+      "sha256_versions": [
+        "2da591548967507eb4281acc1e61180bb746bcf0bde2711f84ddb4e42f864ac8"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0166.bin",
+      "size": 30486,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "166",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b78f0300a7c2b66b531bc38b1228e7c790e0fd10f4ab6756123140a9bfffcfb7",
+      "sha256_versions": [
+        "b78f0300a7c2b66b531bc38b1228e7c790e0fd10f4ab6756123140a9bfffcfb7"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0167.bin",
+      "size": 21799,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "167",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "34712eba0d540150d86840e0ed136a177117900809b88f18c955a00dca6c1cfc",
+      "sha256_versions": [
+        "34712eba0d540150d86840e0ed136a177117900809b88f18c955a00dca6c1cfc"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0168.bin",
+      "size": 36800,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "168",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d59c1dfc2ed78934e98d336ee52208be030439baae531752edf27dd0e48532e6",
+      "sha256_versions": [
+        "d59c1dfc2ed78934e98d336ee52208be030439baae531752edf27dd0e48532e6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0169.bin",
+      "size": 28828,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "169",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "855d8a78d38e3788a1e9fa523bab33f78b34425fa27860322f7dc4068beab020",
+      "sha256_versions": [
+        "855d8a78d38e3788a1e9fa523bab33f78b34425fa27860322f7dc4068beab020"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0170.bin",
+      "size": 2353,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "170",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "5b0a49d6e9157fa8afc2ac3b4f62de6235cdce2ce1eaa1573614747348d76ea9",
+      "sha256_versions": [
+        "5b0a49d6e9157fa8afc2ac3b4f62de6235cdce2ce1eaa1573614747348d76ea9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0171.bin",
+      "size": 26786,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "171",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "681f3258b8be71cdc417bc2e8acd9d5cad57e4069c48e742fe6b6fd0bc553d31",
+      "sha256_versions": [
+        "681f3258b8be71cdc417bc2e8acd9d5cad57e4069c48e742fe6b6fd0bc553d31"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0172.bin",
+      "size": 50350,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "172",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "70576a2dffd3b466b6bff1a1fcbbcb4c72e2fdff35deeb2e8a78927ac6b69dfe",
+      "sha256_versions": [
+        "70576a2dffd3b466b6bff1a1fcbbcb4c72e2fdff35deeb2e8a78927ac6b69dfe"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0173.bin",
+      "size": 59931,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "173",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "4963911a53be7b690d7772a95394d366bfbe0547304419f0c868b48776ef42b7",
+      "sha256_versions": [
+        "4963911a53be7b690d7772a95394d366bfbe0547304419f0c868b48776ef42b7"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0174.bin",
+      "size": 61336,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "174",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3faf1cd89e12ecfdd5f25b891d28e526b0a54d3619f3c7e5f0ae119f03c988f3",
+      "sha256_versions": [
+        "3faf1cd89e12ecfdd5f25b891d28e526b0a54d3619f3c7e5f0ae119f03c988f3"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0175.bin",
+      "size": 3366,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "175",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b99d2bb6898a2fe798aae1b62bde618d200a080f6de737a5a7b3b6f6f26b42ed",
+      "sha256_versions": [
+        "b99d2bb6898a2fe798aae1b62bde618d200a080f6de737a5a7b3b6f6f26b42ed"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0176.bin",
+      "size": 37584,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "176",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "335d3bbd20dc199a21319b4ba6f81332b069f2e516de0b24c599d6e3f5f301fe",
+      "sha256_versions": [
+        "335d3bbd20dc199a21319b4ba6f81332b069f2e516de0b24c599d6e3f5f301fe"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0177.bin",
+      "size": 46827,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "177",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f0d242475f6ff25c456aa2a22326cc778fed8cfa043b139674e08f9d8771f24b",
+      "sha256_versions": [
+        "f0d242475f6ff25c456aa2a22326cc778fed8cfa043b139674e08f9d8771f24b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0178.bin",
+      "size": 25052,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "178",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "163bca60ae304e233aeaaf3e2afec1781ae773d308db11a1888c0ce35a0fb746",
+      "sha256_versions": [
+        "163bca60ae304e233aeaaf3e2afec1781ae773d308db11a1888c0ce35a0fb746"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0179.bin",
+      "size": 61539,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "179",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "168f6a08065acc5f866cce1fdae6a23708b382f991fa1f437f641452bdc3a1fe",
+      "sha256_versions": [
+        "168f6a08065acc5f866cce1fdae6a23708b382f991fa1f437f641452bdc3a1fe"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0180.bin",
+      "size": 12582912,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "180",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "9f0ff40636933480fb5369f2fb554f4d726e5fb310ef356666ebd6d95472c9de",
+      "sha256_versions": [
+        "9f0ff40636933480fb5369f2fb554f4d726e5fb310ef356666ebd6d95472c9de"
+      ],
+      "multipart": true
+    },
+    {
+      "key": "logs/file-0181.bin",
+      "size": 24112,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "181",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f51051665544e355e906a009ec8312e81b9cbf3da523046a47f8723eed2a9067",
+      "sha256_versions": [
+        "f51051665544e355e906a009ec8312e81b9cbf3da523046a47f8723eed2a9067"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0182.bin",
+      "size": 36648,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "182",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "81dd8fb2d88b84f4fb924cb6b11abe7b9209bb2c015d67b0c12e56006955a359",
+      "sha256_versions": [
+        "81dd8fb2d88b84f4fb924cb6b11abe7b9209bb2c015d67b0c12e56006955a359"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0183.bin",
+      "size": 65225,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "183",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "1135de3427b179688cdedfdf9e0497f2cdf6c734382fab43e78d54d874f64ff4",
+      "sha256_versions": [
+        "1135de3427b179688cdedfdf9e0497f2cdf6c734382fab43e78d54d874f64ff4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0184.bin",
+      "size": 51841,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "184",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b97b98095c944f4ec72a495e825242948b33e446ba39d635e8efa580ebfba01f",
+      "sha256_versions": [
+        "b97b98095c944f4ec72a495e825242948b33e446ba39d635e8efa580ebfba01f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0185.bin",
+      "size": 48401,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "185",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "800a5cb8a0a771efece52733bab4d8ec53ad3acc934849c9a23d8f12a7abdd1e",
+      "sha256_versions": [
+        "8dd8d6de870d05a23f5fbd1c06e668e4aca84e763105ee2ae8c617e6aabb8fcf",
+        "079042c5487c1e7652b6f3ea9cf937989d8cb34186f4ae225b5f3ccd7c7659ac",
+        "800a5cb8a0a771efece52733bab4d8ec53ad3acc934849c9a23d8f12a7abdd1e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0186.bin",
+      "size": 40112,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "186",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c747b5a0428830bcf0982afd2ce045020b1965cfa9c93f18cf09e785c5509c80",
+      "sha256_versions": [
+        "c747b5a0428830bcf0982afd2ce045020b1965cfa9c93f18cf09e785c5509c80"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0187.bin",
+      "size": 25650,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "187",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "497187c34495905b866c4588652771ed2d0fe79e700131c02c7003e00b8d4e52",
+      "sha256_versions": [
+        "497187c34495905b866c4588652771ed2d0fe79e700131c02c7003e00b8d4e52"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0188.bin",
+      "size": 43950,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "188",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "629e651c4f851eb01b8d7dd48b8b686696ca726e145bcf75dd83d802ad0a5c5f",
+      "sha256_versions": [
+        "629e651c4f851eb01b8d7dd48b8b686696ca726e145bcf75dd83d802ad0a5c5f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0189.bin",
+      "size": 25279,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "189",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "94709af82dd2a483cb874df60b484fcbbd7da1bf4d021ee5ebda81f8e4a8aaa9",
+      "sha256_versions": [
+        "94709af82dd2a483cb874df60b484fcbbd7da1bf4d021ee5ebda81f8e4a8aaa9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0190.bin",
+      "size": 23661,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "190",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "affea13c316a75d6a53f3dcbe7c627814d1bf7558535d2e1d0d95253cb9febce",
+      "sha256_versions": [
+        "affea13c316a75d6a53f3dcbe7c627814d1bf7558535d2e1d0d95253cb9febce"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0191.bin",
+      "size": 14643,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "191",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "05ee546afb065cb791fb40179e00cb6c1f06f109dff2bdbc71d6a4e634f4456f",
+      "sha256_versions": [
+        "05ee546afb065cb791fb40179e00cb6c1f06f109dff2bdbc71d6a4e634f4456f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0192.bin",
+      "size": 18630,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "192",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f6d14ed2a5c23267b483fc0442373cefcf2eab5af5bdfb9dcc27bb85e1798d18",
+      "sha256_versions": [
+        "f6d14ed2a5c23267b483fc0442373cefcf2eab5af5bdfb9dcc27bb85e1798d18"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0193.bin",
+      "size": 24835,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "193",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "2bd4055a16111983bef563da044cec1d68c18c985c190f66ed7c11cf819ef279",
+      "sha256_versions": [
+        "2bd4055a16111983bef563da044cec1d68c18c985c190f66ed7c11cf819ef279"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0194.bin",
+      "size": 10880,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "194",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "393c4b1fd9295dcecc50c9b98d29a61769dad6a23c78ebfd25869bb7a2c92527",
+      "sha256_versions": [
+        "393c4b1fd9295dcecc50c9b98d29a61769dad6a23c78ebfd25869bb7a2c92527"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0195.bin",
+      "size": 50689,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "195",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ecb4a9c5adad89434e8e14c6a7088f6df1732a10583415c8bf68232719993437",
+      "sha256_versions": [
+        "ecb4a9c5adad89434e8e14c6a7088f6df1732a10583415c8bf68232719993437"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0196.bin",
+      "size": 57515,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "196",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "50d75cbb85824d31caf928b9e15c5d2852b215aadf96d9682f5e31a883c05ef5",
+      "sha256_versions": [
+        "50d75cbb85824d31caf928b9e15c5d2852b215aadf96d9682f5e31a883c05ef5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0197.bin",
+      "size": 1287,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "197",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f3b6346a3f583ec6714c0aecfbe39f09a3fadd32a8395d23f91bd3e85717f1d2",
+      "sha256_versions": [
+        "f3b6346a3f583ec6714c0aecfbe39f09a3fadd32a8395d23f91bd3e85717f1d2"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0198.bin",
+      "size": 57476,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "198",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "44d97db8f283a9b5cb848494651babc98dd2b730d1bd5deab7607b1dff02e4e1",
+      "sha256_versions": [
+        "44d97db8f283a9b5cb848494651babc98dd2b730d1bd5deab7607b1dff02e4e1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0199.bin",
+      "size": 21877,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "199",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b0f4f75f675f18a3f4682675079b328ba3883570b64b05b9c742abd572997718",
+      "sha256_versions": [
+        "b0f4f75f675f18a3f4682675079b328ba3883570b64b05b9c742abd572997718"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0200.bin",
+      "size": 43615,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "200",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "852bcdb613be8cbd04abc29154795970f8827d5542228a8d0090de2a584e3b9f",
+      "sha256_versions": [
+        "852bcdb613be8cbd04abc29154795970f8827d5542228a8d0090de2a584e3b9f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0201.bin",
+      "size": 64339,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "201",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5a1baefcfc60946886784abc88232b98a6f9d00e1dc873ba34131d86aba13aa9",
+      "sha256_versions": [
+        "5a1baefcfc60946886784abc88232b98a6f9d00e1dc873ba34131d86aba13aa9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0202.bin",
+      "size": 7648,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "202",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7f28e90eacd9bf893606a4392a4efa36644f1267746fe525015150398dfb9380",
+      "sha256_versions": [
+        "7f28e90eacd9bf893606a4392a4efa36644f1267746fe525015150398dfb9380"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0203.bin",
+      "size": 4164,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "203",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c8fd99521f4c50ce554376feb423ecd36c468bfcd96921534035122f71576fd8",
+      "sha256_versions": [
+        "c8fd99521f4c50ce554376feb423ecd36c468bfcd96921534035122f71576fd8"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0204.bin",
+      "size": 19488,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "204",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7f5419474dd8232e242359e41ce99f2622dcf626af6d9902f1385082da88f05b",
+      "sha256_versions": [
+        "7f5419474dd8232e242359e41ce99f2622dcf626af6d9902f1385082da88f05b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0205.bin",
+      "size": 61659,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "205",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "6b0eca5ffa7f953a6368b44b01de3b80d7c1692f441b7821706f75d83d46371f",
+      "sha256_versions": [
+        "6b0eca5ffa7f953a6368b44b01de3b80d7c1692f441b7821706f75d83d46371f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0206.bin",
+      "size": 15481,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "206",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "97bea97bfe622217a0cf6434f8852153232af94f7d2ea26de0d1df79a381dc81",
+      "sha256_versions": [
+        "97bea97bfe622217a0cf6434f8852153232af94f7d2ea26de0d1df79a381dc81"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0207.bin",
+      "size": 52479,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "207",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c766663181533b923d45ef3e5fea0aca607a4c4b97a7230500db6b69ec1b0c38",
+      "sha256_versions": [
+        "c766663181533b923d45ef3e5fea0aca607a4c4b97a7230500db6b69ec1b0c38"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0208.bin",
+      "size": 65213,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "208",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "121020a40776f8a205a1edf16b0a522c7994e12be9842fcd03877c5cef43d242",
+      "sha256_versions": [
+        "121020a40776f8a205a1edf16b0a522c7994e12be9842fcd03877c5cef43d242"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0209.bin",
+      "size": 10206,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "209",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f0d56ac5e54fce06c88f12f30a9b7a6bc3393c790fb643c7e5d576ab9424cb47",
+      "sha256_versions": [
+        "f0d56ac5e54fce06c88f12f30a9b7a6bc3393c790fb643c7e5d576ab9424cb47"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0210.bin",
+      "size": 41641,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "210",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "db5d8f263959def48574424f26272c74b8ccab4df3b6288eebf13eaf4d86c5b2",
+      "sha256_versions": [
+        "db5d8f263959def48574424f26272c74b8ccab4df3b6288eebf13eaf4d86c5b2"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0211.bin",
+      "size": 40265,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "211",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c4de3674bace7f4688777126d3cc2cdf29e4890c13ec46b9f38c072d450e5e63",
+      "sha256_versions": [
+        "c4de3674bace7f4688777126d3cc2cdf29e4890c13ec46b9f38c072d450e5e63"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0212.bin",
+      "size": 8524,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "212",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9c2e5c8816a46965f66ba3b7c3d34971619ea20f8b9dcb227e37ac9f9625e0dc",
+      "sha256_versions": [
+        "9c2e5c8816a46965f66ba3b7c3d34971619ea20f8b9dcb227e37ac9f9625e0dc"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0213.bin",
+      "size": 15481,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "213",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "02f678eaa71ab77c9fab18772a634acbec2267ffb53f785aa85b7704404be9b9",
+      "sha256_versions": [
+        "02f678eaa71ab77c9fab18772a634acbec2267ffb53f785aa85b7704404be9b9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0214.bin",
+      "size": 9893,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "214",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "9b32475d40599dd6b1b24bc16c111618ca268a9ca2fcb2e3fe0135053bdab8c0",
+      "sha256_versions": [
+        "9b32475d40599dd6b1b24bc16c111618ca268a9ca2fcb2e3fe0135053bdab8c0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0215.bin",
+      "size": 9328,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "215",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "4f9182d39944eb90314dd39d5e5d5112a4b4d13c6a9fc232628c3d622fbec4e8",
+      "sha256_versions": [
+        "2b9ea952e0d680056284a649b55fede694b4df4c340c6a7605c70e92a40218bf",
+        "d2264f36d4bd1b0915cd48a0122a2edecfda05e3f7b7a4d38c7731231864bc8b",
+        "4f9182d39944eb90314dd39d5e5d5112a4b4d13c6a9fc232628c3d622fbec4e8"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0216.bin",
+      "size": 23396,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "216",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "45ee5207fcb7315a5d4eb54eb3474f5d61131cdc3a113a040c81ce8b1e3dc1f3",
+      "sha256_versions": [
+        "45ee5207fcb7315a5d4eb54eb3474f5d61131cdc3a113a040c81ce8b1e3dc1f3"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0217.bin",
+      "size": 19921,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "217",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "08935b3383d92decc1be873a5047e4e63c293cec5dd026d928fb880f470832bc",
+      "sha256_versions": [
+        "08935b3383d92decc1be873a5047e4e63c293cec5dd026d928fb880f470832bc"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0218.bin",
+      "size": 6543,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "218",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "714144c0f2a8f2bac52c1f9b29195f5d6ad1fb3e61972e072ea6e368a774fd9b",
+      "sha256_versions": [
+        "714144c0f2a8f2bac52c1f9b29195f5d6ad1fb3e61972e072ea6e368a774fd9b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0219.bin",
+      "size": 64112,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "219",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "821790c09cd344ae0bb23b5eef10c8b758b99a51b28f0a136128731942a93b3f",
+      "sha256_versions": [
+        "821790c09cd344ae0bb23b5eef10c8b758b99a51b28f0a136128731942a93b3f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0220.bin",
+      "size": 38238,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "220",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "36886f547c6be61bf6757cc41ace6dc3dbf99638ac3e0ab1c87750d04936d3d1",
+      "sha256_versions": [
+        "36886f547c6be61bf6757cc41ace6dc3dbf99638ac3e0ab1c87750d04936d3d1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0221.bin",
+      "size": 8770,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "221",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "bc3b198c3054beb72396ad286971a93cabeefc4361ad1c7b6503a66846c2a2aa",
+      "sha256_versions": [
+        "bc3b198c3054beb72396ad286971a93cabeefc4361ad1c7b6503a66846c2a2aa"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0222.bin",
+      "size": 54643,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "222",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "a3da68c870e372fea9153a6a587e7be8979ab1ed8ba562e9eb8365aa095a06de",
+      "sha256_versions": [
+        "a3da68c870e372fea9153a6a587e7be8979ab1ed8ba562e9eb8365aa095a06de"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0223.bin",
+      "size": 22065,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "223",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "32309b2f455b88d31386841588ac20365686c8927df5b50cdbcf63629e073331",
+      "sha256_versions": [
+        "32309b2f455b88d31386841588ac20365686c8927df5b50cdbcf63629e073331"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0224.bin",
+      "size": 26003,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "224",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "bf47e456b3568ab9bca4152d792bce544bf902313243ec80d1a82ccc52c4fd7a",
+      "sha256_versions": [
+        "bf47e456b3568ab9bca4152d792bce544bf902313243ec80d1a82ccc52c4fd7a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0225.bin",
+      "size": 64891,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "225",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "6a85205f0fe56a13f9b3ad7b7d86361f28d8618c1609a6fd892240f5bf68c7c4",
+      "sha256_versions": [
+        "6a85205f0fe56a13f9b3ad7b7d86361f28d8618c1609a6fd892240f5bf68c7c4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0226.bin",
+      "size": 7400,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "226",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f2f37dd8718bb59aa6b14ad3b807d64d43d3139efc835bad66d32259bad2594b",
+      "sha256_versions": [
+        "f2f37dd8718bb59aa6b14ad3b807d64d43d3139efc835bad66d32259bad2594b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0227.bin",
+      "size": 63665,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "227",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "257799a13ea8cba75e234e0c6aaabf7e044963ba6ab8e7ea045e91f1d0c2442f",
+      "sha256_versions": [
+        "257799a13ea8cba75e234e0c6aaabf7e044963ba6ab8e7ea045e91f1d0c2442f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0228.bin",
+      "size": 52751,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "228",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "d7d04374857838ea794974e4485b6650fc3e6e448d57422be9c52068c97058e5",
+      "sha256_versions": [
+        "d7d04374857838ea794974e4485b6650fc3e6e448d57422be9c52068c97058e5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0229.bin",
+      "size": 54419,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "229",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "0bb1086284ef0aebeb1702151f00267e6ca8561ad9150bb7c2ba87bde7c7c196",
+      "sha256_versions": [
+        "0bb1086284ef0aebeb1702151f00267e6ca8561ad9150bb7c2ba87bde7c7c196"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0230.bin",
+      "size": 61440,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "230",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "99180242a9566b2ec1859fd23ffb151c1fe9480ba58e3956fb35e3065c6a326a",
+      "sha256_versions": [
+        "99180242a9566b2ec1859fd23ffb151c1fe9480ba58e3956fb35e3065c6a326a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0231.bin",
+      "size": 56515,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "231",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "e565a028dc7c89263d06b065c88bc6666bf90511d16207f2faab430a40009ecc",
+      "sha256_versions": [
+        "e565a028dc7c89263d06b065c88bc6666bf90511d16207f2faab430a40009ecc"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0232.bin",
+      "size": 27135,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "232",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "8a4c42e63d77902a28c05a6c7e7e06e14cd67893c3d3c6f7ef7fc5fde69249f1",
+      "sha256_versions": [
+        "8a4c42e63d77902a28c05a6c7e7e06e14cd67893c3d3c6f7ef7fc5fde69249f1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0233.bin",
+      "size": 32943,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "233",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "eb5af7bdac5906e23966928e03d0369be6b8c4a7df9646684f3ef2f65d27edb9",
+      "sha256_versions": [
+        "eb5af7bdac5906e23966928e03d0369be6b8c4a7df9646684f3ef2f65d27edb9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0234.bin",
+      "size": 48579,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "234",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "396370a121ed1f1986913250accda94890af2005bfb5b02ba561d8998725129a",
+      "sha256_versions": [
+        "396370a121ed1f1986913250accda94890af2005bfb5b02ba561d8998725129a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0235.bin",
+      "size": 7769,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "235",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "23f0ea773f19fa948a184e76840d7d9c0484b76b1d447e14eb8f0d1f22a37bed",
+      "sha256_versions": [
+        "23f0ea773f19fa948a184e76840d7d9c0484b76b1d447e14eb8f0d1f22a37bed"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0236.bin",
+      "size": 57832,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "236",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "791a8e61ea52a9e74c780e50d5d9f0bef4c5cc6d63430e06edc0f71f37448c83",
+      "sha256_versions": [
+        "791a8e61ea52a9e74c780e50d5d9f0bef4c5cc6d63430e06edc0f71f37448c83"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0237.bin",
+      "size": 54108,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "237",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ea6a8ae95a8734c98424706970ce49a0b782c9529ee5949831df79a34e65adad",
+      "sha256_versions": [
+        "ea6a8ae95a8734c98424706970ce49a0b782c9529ee5949831df79a34e65adad"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0238.bin",
+      "size": 56250,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "238",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fa5978cb0e288022b02991c16acd67745705e7f3e12f1a2cdd4a11051fedf36f",
+      "sha256_versions": [
+        "fa5978cb0e288022b02991c16acd67745705e7f3e12f1a2cdd4a11051fedf36f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0239.bin",
+      "size": 44897,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "239",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "860dde37b6540b2499efddea531c9bf5cc56e9c90a1e36ae5a2bb78d236869bf",
+      "sha256_versions": [
+        "860dde37b6540b2499efddea531c9bf5cc56e9c90a1e36ae5a2bb78d236869bf"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0240.bin",
+      "size": 12582912,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "240",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "f9c58315be676c6ddbbb462fe9fa974362be9bd56a0cc1a9bf68d539840ef7af",
+      "sha256_versions": [
+        "f9c58315be676c6ddbbb462fe9fa974362be9bd56a0cc1a9bf68d539840ef7af"
+      ],
+      "multipart": true
+    },
+    {
+      "key": "images/file-0241.bin",
+      "size": 39361,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "241",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "6c3c01507b178b348972d0b7614626d76efadabc2a7f926ab31b8d840466a251",
+      "sha256_versions": [
+        "6c3c01507b178b348972d0b7614626d76efadabc2a7f926ab31b8d840466a251"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0242.bin",
+      "size": 34198,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "242",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f2ca156145b325fd5087e46adf9377207b76f806ca285c3351133699b3583892",
+      "sha256_versions": [
+        "f2ca156145b325fd5087e46adf9377207b76f806ca285c3351133699b3583892"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0243.bin",
+      "size": 62923,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "243",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "c5c5e516dfa3daa709cd1e365f16a2a6aa38e36060b231715114f928006d564d",
+      "sha256_versions": [
+        "c5c5e516dfa3daa709cd1e365f16a2a6aa38e36060b231715114f928006d564d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0244.bin",
+      "size": 31736,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "244",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "75b26f4eae38c71841ae3c1dbfa5fee574a871ddf4a493a4317325e3c41721e9",
+      "sha256_versions": [
+        "75b26f4eae38c71841ae3c1dbfa5fee574a871ddf4a493a4317325e3c41721e9"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0245.bin",
+      "size": 14921,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "245",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "afc774103a41f9082723beb63b330dc6d4b4ed220d30c5224fdf26c3d1dfbb94",
+      "sha256_versions": [
+        "bbd47790071bc2f340d3cd35775ab26c213a6500d6cd501d1b1efbbd837dc930",
+        "c15d02eae20d4a5583add3d74cb6813660515d8ad6ba66e0c3a054c74d778aee",
+        "afc774103a41f9082723beb63b330dc6d4b4ed220d30c5224fdf26c3d1dfbb94"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0246.bin",
+      "size": 14239,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "246",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7af6729fd9303ae2f63785e4515169eaac92a8feb85cc7d67d744e4c50730420",
+      "sha256_versions": [
+        "7af6729fd9303ae2f63785e4515169eaac92a8feb85cc7d67d744e4c50730420"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0247.bin",
+      "size": 47121,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "247",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "bace9f6ddfc38c18ea4aeec376c4792a82572c28753e884a6230f3d921d0965a",
+      "sha256_versions": [
+        "bace9f6ddfc38c18ea4aeec376c4792a82572c28753e884a6230f3d921d0965a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0248.bin",
+      "size": 36887,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "248",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5949a4ac4566790b7e60cf5c0a6ad9912ab2c52e1c4d890f64b551e39695985e",
+      "sha256_versions": [
+        "5949a4ac4566790b7e60cf5c0a6ad9912ab2c52e1c4d890f64b551e39695985e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0249.bin",
+      "size": 11475,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "249",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7cac5db9e4dc81bd30bed4225d925de758b6fe85eea52b7aeb9c52d6a400fce4",
+      "sha256_versions": [
+        "7cac5db9e4dc81bd30bed4225d925de758b6fe85eea52b7aeb9c52d6a400fce4"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0250.bin",
+      "size": 65306,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "250",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "3a6d18b0bc34920e04aa55a094c23be0ea01f970157b5fc6860a95052644ab1a",
+      "sha256_versions": [
+        "3a6d18b0bc34920e04aa55a094c23be0ea01f970157b5fc6860a95052644ab1a"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0251.bin",
+      "size": 61290,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "251",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ddf59e00f07a78091341e2b1e19d01ed609b8ced067ad9db86ed26ba10fedb82",
+      "sha256_versions": [
+        "ddf59e00f07a78091341e2b1e19d01ed609b8ced067ad9db86ed26ba10fedb82"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0252.bin",
+      "size": 58285,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "252",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "97d8037ef3baa784cc03fd8543aed74f64d44950df5d2635e9a30ddde714a95f",
+      "sha256_versions": [
+        "97d8037ef3baa784cc03fd8543aed74f64d44950df5d2635e9a30ddde714a95f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0253.bin",
+      "size": 48468,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "253",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3197cfb2b0934713ed9587f33bb16e0c17d6417e3a7f24c6f929a26f5c3d3249",
+      "sha256_versions": [
+        "3197cfb2b0934713ed9587f33bb16e0c17d6417e3a7f24c6f929a26f5c3d3249"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0254.bin",
+      "size": 64305,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "254",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "24cc5ddc4df121d16943599f4753b830d807e3feb2ae973fe7f5901bf1c4ff26",
+      "sha256_versions": [
+        "24cc5ddc4df121d16943599f4753b830d807e3feb2ae973fe7f5901bf1c4ff26"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0255.bin",
+      "size": 31511,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "255",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "22b37ec87c2b614139ea63375618b1dd0a91f8e961c8fb1d027483731669482b",
+      "sha256_versions": [
+        "22b37ec87c2b614139ea63375618b1dd0a91f8e961c8fb1d027483731669482b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0256.bin",
+      "size": 20207,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "256",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "f95652da70e8e0d9ef8a63d8b6954956334ff7006315f8e9976d7a883f7791f0",
+      "sha256_versions": [
+        "f95652da70e8e0d9ef8a63d8b6954956334ff7006315f8e9976d7a883f7791f0"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0257.bin",
+      "size": 41024,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "257",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "895cc0143adeb4e3f887028c24f4094d21b4fc7b4642871704ffa7ecdaeaddb6",
+      "sha256_versions": [
+        "895cc0143adeb4e3f887028c24f4094d21b4fc7b4642871704ffa7ecdaeaddb6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0258.bin",
+      "size": 26266,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "258",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ff6b17f9909edfd4bccb592077e61b89ddf9350cb786c17958ba7ce80c9b293d",
+      "sha256_versions": [
+        "ff6b17f9909edfd4bccb592077e61b89ddf9350cb786c17958ba7ce80c9b293d"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0259.bin",
+      "size": 57036,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "259",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "669d97ad7f5518ff11e55c7b49dd76bb3d45d7dcf2a37a9ad005c6bd10465dde",
+      "sha256_versions": [
+        "669d97ad7f5518ff11e55c7b49dd76bb3d45d7dcf2a37a9ad005c6bd10465dde"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0260.bin",
+      "size": 19478,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "260",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "4797a124023fa22f423203046fac742a38c1f59f8d696f0adc675b0a96aadf6f",
+      "sha256_versions": [
+        "4797a124023fa22f423203046fac742a38c1f59f8d696f0adc675b0a96aadf6f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0261.bin",
+      "size": 24894,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "261",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "03f7b5e472228a52f5c2283472ad495af4de2db2ff8a38ac36cf9f6530d8b8bb",
+      "sha256_versions": [
+        "03f7b5e472228a52f5c2283472ad495af4de2db2ff8a38ac36cf9f6530d8b8bb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0262.bin",
+      "size": 3991,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "262",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "75c5324326898bbc577c2e648815065739b773a5249b871c52ae09e96e1f5092",
+      "sha256_versions": [
+        "75c5324326898bbc577c2e648815065739b773a5249b871c52ae09e96e1f5092"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0263.bin",
+      "size": 45132,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "263",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ae91b30a42bfc1b0b2c40c75d19169fff4b0f48e45bc05b4c6f4ad2cb908b162",
+      "sha256_versions": [
+        "ae91b30a42bfc1b0b2c40c75d19169fff4b0f48e45bc05b4c6f4ad2cb908b162"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0264.bin",
+      "size": 9155,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "264",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3116406070bcd3ab5a5e858e54abb1a2684bbe763c5c69f437a09c5fc350f594",
+      "sha256_versions": [
+        "3116406070bcd3ab5a5e858e54abb1a2684bbe763c5c69f437a09c5fc350f594"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0265.bin",
+      "size": 51137,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "265",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "033307584c6f5000906ce9c8651d2554852865bb25ee3a170899a36e459d4281",
+      "sha256_versions": [
+        "033307584c6f5000906ce9c8651d2554852865bb25ee3a170899a36e459d4281"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0266.bin",
+      "size": 18526,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "266",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "8a34bc47c05474392ddec0facb151f3bf3cbfcdffd4fd0a85139013e513e7c80",
+      "sha256_versions": [
+        "8a34bc47c05474392ddec0facb151f3bf3cbfcdffd4fd0a85139013e513e7c80"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0267.bin",
+      "size": 11675,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "267",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "33e45255acf8c80ad5dfde6656e1501aa75af3ad4bd20ad09137b07d17792e0b",
+      "sha256_versions": [
+        "33e45255acf8c80ad5dfde6656e1501aa75af3ad4bd20ad09137b07d17792e0b"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0268.bin",
+      "size": 5321,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "268",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "bc55e7d1967a31915c5cfa13c70fc5cd3cc8d88d30f5b9a154c8d9e58950c4ce",
+      "sha256_versions": [
+        "bc55e7d1967a31915c5cfa13c70fc5cd3cc8d88d30f5b9a154c8d9e58950c4ce"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0269.bin",
+      "size": 51297,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "269",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3070da33481e5f2a0fbc76b6981c4a29faf28859bc4c43cddee620b2dd8788b1",
+      "sha256_versions": [
+        "3070da33481e5f2a0fbc76b6981c4a29faf28859bc4c43cddee620b2dd8788b1"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0270.bin",
+      "size": 5113,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "270",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "b66c9d8540bf35ad44b0c64b609638837b0f197f860b9baed72df7ca35176ae8",
+      "sha256_versions": [
+        "b66c9d8540bf35ad44b0c64b609638837b0f197f860b9baed72df7ca35176ae8"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0271.bin",
+      "size": 19808,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "271",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "094160b7aeca4a6387f3ebfb2a3a70781d8170dd853b11c23b4ec7957bd9041e",
+      "sha256_versions": [
+        "094160b7aeca4a6387f3ebfb2a3a70781d8170dd853b11c23b4ec7957bd9041e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0272.bin",
+      "size": 46002,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "272",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3ad24e0c5c0f18eb034a6a4c0699b1a866455e373a30251cea27d539f69b1d10",
+      "sha256_versions": [
+        "3ad24e0c5c0f18eb034a6a4c0699b1a866455e373a30251cea27d539f69b1d10"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0273.bin",
+      "size": 2052,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "273",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "31f83319db0d4f034c684aad0d6843ab674839bd799a9006ed14d57c01a8613f",
+      "sha256_versions": [
+        "31f83319db0d4f034c684aad0d6843ab674839bd799a9006ed14d57c01a8613f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0274.bin",
+      "size": 61315,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "274",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "77584be36778ce1b84a7a4f1f8cecb14f222550fa520f2ec9c836bcae9e399aa",
+      "sha256_versions": [
+        "77584be36778ce1b84a7a4f1f8cecb14f222550fa520f2ec9c836bcae9e399aa"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0275.bin",
+      "size": 44516,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "275",
+        "project-name": "objstore-portability"
+      },
+      "versions": 3,
+      "sha256": "59aedb9781f740886e26f5a658569178206286d9ea5d4547c38c01e530b16c2c",
+      "sha256_versions": [
+        "9949bc4b7e3132a510f95bb4dc9905955f452c82d106046c1216d07fe58d7dda",
+        "af2e17f9ccf14ab04c17c397b13e4022a3a4bd0fc1d8bcc17bffbd90ab920e49",
+        "59aedb9781f740886e26f5a658569178206286d9ea5d4547c38c01e530b16c2c"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0276.bin",
+      "size": 21725,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "276",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "25dee8097cae82679200a2ad18fc62ff3dfbe9b2ad42b4f26b76a30a1bd9ae2e",
+      "sha256_versions": [
+        "25dee8097cae82679200a2ad18fc62ff3dfbe9b2ad42b4f26b76a30a1bd9ae2e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0277.bin",
+      "size": 37864,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "277",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5cc19175ce5c07a2da58cdaf89cc26ee2ce68fed78327a55a6acf0f568220249",
+      "sha256_versions": [
+        "5cc19175ce5c07a2da58cdaf89cc26ee2ce68fed78327a55a6acf0f568220249"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0278.bin",
+      "size": 42343,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "278",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3cdf59b01754d0b4bf30b0c6df1cd713f04ca1db45e99f03c2fbf048938e5cea",
+      "sha256_versions": [
+        "3cdf59b01754d0b4bf30b0c6df1cd713f04ca1db45e99f03c2fbf048938e5cea"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0279.bin",
+      "size": 23943,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "279",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5a3f9be5a3e44ca503a131d7d42525676e0d08943bc9956dee1c9cd9dec6a120",
+      "sha256_versions": [
+        "5a3f9be5a3e44ca503a131d7d42525676e0d08943bc9956dee1c9cd9dec6a120"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0280.bin",
+      "size": 23149,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "280",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "b8f6add181208cd74cbee9f82710cdb2ba4d87a214efe425227eff7aa2907a12",
+      "sha256_versions": [
+        "b8f6add181208cd74cbee9f82710cdb2ba4d87a214efe425227eff7aa2907a12"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0281.bin",
+      "size": 32802,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "281",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "5a5519b01d34492a79574a459ab6b805ffe5f6b41bf0904302713b9a77ebcd3e",
+      "sha256_versions": [
+        "5a5519b01d34492a79574a459ab6b805ffe5f6b41bf0904302713b9a77ebcd3e"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0282.bin",
+      "size": 28060,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "282",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3bcd440ff8b8477ff935954259d2aa7ae5e9272d36808c85f86a5798e75df3fb",
+      "sha256_versions": [
+        "3bcd440ff8b8477ff935954259d2aa7ae5e9272d36808c85f86a5798e75df3fb"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0283.bin",
+      "size": 58859,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "283",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "91ffa6488f374a185368123a17493b6c3b2fb95c774edc8c9073ee5af632a75f",
+      "sha256_versions": [
+        "91ffa6488f374a185368123a17493b6c3b2fb95c774edc8c9073ee5af632a75f"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0284.bin",
+      "size": 10729,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "284",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "ff276ad0e33f79da125d0f9d9a788aade21f1955a1d36a0d0dab5bf91a4406cc",
+      "sha256_versions": [
+        "ff276ad0e33f79da125d0f9d9a788aade21f1955a1d36a0d0dab5bf91a4406cc"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0285.bin",
+      "size": 49113,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "285",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "7ccceb090d1c388f8bd1e7662e08286eae47f48320e58a98181b9f0bb1a754d8",
+      "sha256_versions": [
+        "7ccceb090d1c388f8bd1e7662e08286eae47f48320e58a98181b9f0bb1a754d8"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0286.bin",
+      "size": 56394,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "286",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "96210d10f962031d7048c47ac0f03eccc5749df31da667e01c0f64062a75ca29",
+      "sha256_versions": [
+        "96210d10f962031d7048c47ac0f03eccc5749df31da667e01c0f64062a75ca29"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0287.bin",
+      "size": 32602,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "287",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "a49cbf4c20d21d46fa03d08a3882ae6da6b0a0d56e6af5a0d14bbaaa417ac596",
+      "sha256_versions": [
+        "a49cbf4c20d21d46fa03d08a3882ae6da6b0a0d56e6af5a0d14bbaaa417ac596"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0288.bin",
+      "size": 32657,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "288",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b2c6f4ad38926a53ae030211b2f5538920a21a700ac1f2d2814dded845867b4c",
+      "sha256_versions": [
+        "b2c6f4ad38926a53ae030211b2f5538920a21a700ac1f2d2814dded845867b4c"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0289.bin",
+      "size": 64687,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "289",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "1bd96e2b9937c37a9976aeb19f8d33166b6b27669d15e75afd924af1ce52d1a6",
+      "sha256_versions": [
+        "1bd96e2b9937c37a9976aeb19f8d33166b6b27669d15e75afd924af1ce52d1a6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0290.bin",
+      "size": 27095,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "290",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "versions": 1,
+      "sha256": "3a14aff5b931a2e45a20813415a8dd512da7d94c23872537c4b842e35a4f19ab",
+      "sha256_versions": [
+        "3a14aff5b931a2e45a20813415a8dd512da7d94c23872537c4b842e35a4f19ab"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0291.bin",
+      "size": 15952,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "291",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "15263a69c543bb6fe82be3eb2b7c4790c4345eee5167588d02fb37399f1b4732",
+      "sha256_versions": [
+        "15263a69c543bb6fe82be3eb2b7c4790c4345eee5167588d02fb37399f1b4732"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0292.bin",
+      "size": 7625,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "292",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "fab56ce981edb15c0cf63545aaf7cc809840f6f7f6f7c8d1559ed2dd7d2a3128",
+      "sha256_versions": [
+        "fab56ce981edb15c0cf63545aaf7cc809840f6f7f6f7c8d1559ed2dd7d2a3128"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "logs/file-0293.bin",
+      "size": 9820,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "293",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "05826d1f771503c516837d53c7e46dc0f95fb8dac8b10e43e9385e6374b725e5",
+      "sha256_versions": [
+        "05826d1f771503c516837d53c7e46dc0f95fb8dac8b10e43e9385e6374b725e5"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/file-0294.bin",
+      "size": 65202,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "294",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "8c9731341344e61b2409238faba0736d90aee1af8fa5067d2dabbcceb38af652",
+      "sha256_versions": [
+        "8c9731341344e61b2409238faba0736d90aee1af8fa5067d2dabbcceb38af652"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2025/file-0295.bin",
+      "size": 36224,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "295",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "3182795439d314bb0cb9562caf2617788f520a6465a2984cc491b3df73289175",
+      "sha256_versions": [
+        "3182795439d314bb0cb9562caf2617788f520a6465a2984cc491b3df73289175"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "docs/2026/q4/file-0296.bin",
+      "size": 63894,
+      "content_type": "text/plain",
+      "metadata": {
+        "author": "kallay",
+        "index": "296",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "af5e16c3179cecc6966ab6410eb89413c9ba2e68b21c856616b4a6fb22180882",
+      "sha256_versions": [
+        "af5e16c3179cecc6966ab6410eb89413c9ba2e68b21c856616b4a6fb22180882"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "images/file-0297.bin",
+      "size": 50903,
+      "content_type": "image/png",
+      "metadata": {
+        "author": "kallay",
+        "index": "297",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "97ea0f2b4e658fd00fdcb3e20abf8490580239e1d73f9e32ae52409029974af6",
+      "sha256_versions": [
+        "97ea0f2b4e658fd00fdcb3e20abf8490580239e1d73f9e32ae52409029974af6"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/raw/file-0298.bin",
+      "size": 27445,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "298",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "1c230f8969a5b999f9d47a64dbffbe959f253a9117819faabe23bc720abafa60",
+      "sha256_versions": [
+        "1c230f8969a5b999f9d47a64dbffbe959f253a9117819faabe23bc720abafa60"
+      ],
+      "multipart": false
+    },
+    {
+      "key": "data/processed/file-0299.bin",
+      "size": 51437,
+      "content_type": "application/json",
+      "metadata": {
+        "author": "kallay",
+        "index": "299",
+        "project-name": "objstore-portability"
+      },
+      "versions": 1,
+      "sha256": "b1c8a67d0c3badee6fc2081c61215bcceca06c6567ea62550af2640decf68782",
+      "sha256_versions": [
+        "b1c8a67d0c3badee6fc2081c61215bcceca06c6567ea62550af2640decf68782"
+      ],
+      "multipart": false
+    }
+  ]
+}

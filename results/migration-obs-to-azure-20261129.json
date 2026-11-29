@@ -1,0 +1,424 @@
+{
+  "label": "obs-to-azure",
+  "target": "azure",
+  "prefix": "migration/",
+  "checked": "2026-11-29T21:01:10+00:00",
+  "summary": {
+    "objects": 300,
+    "present": 0,
+    "content_ok": 0,
+    "content_type_ok": 0,
+    "metadata_ok": 0,
+    "metadata_case_preserved": 0,
+    "multipart_ok": 0,
+    "versioned_objects": 0,
+    "versions_preserved": 0
+  },
+  "rclone_metadata_keys": [],
+  "extra_objects": 0,
+  "extra_versioned_copies": 0,
+  "extra_examples": [],
+  "issues": [
+    {
+      "key": "docs/file-0000.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0001.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0002.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0003.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0004.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0005.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0006.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0007.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0008.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0009.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0010.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0011.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0012.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0013.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0014.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0015.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0016.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0017.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0018.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0019.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0020.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0021.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0022.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0023.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0024.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0025.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0026.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0027.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0028.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0029.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0030.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0031.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0032.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0033.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0034.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0035.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0036.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0037.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0038.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0039.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0040.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0041.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0042.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0043.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0044.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0045.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0046.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0047.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0048.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0049.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0050.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0051.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0052.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0053.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0054.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0055.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0056.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0057.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0058.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0059.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0060.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0061.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0062.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0063.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0064.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0065.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0066.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0067.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0068.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0069.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0070.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0071.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0072.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0073.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0074.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0075.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0076.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0077.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0078.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0079.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0080.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0081.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0082.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0083.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0084.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0085.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0086.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0087.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0088.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0089.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0090.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0091.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0092.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2026/q4/file-0093.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "images/file-0094.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/raw/file-0095.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "data/processed/file-0096.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "logs/file-0097.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/file-0098.bin",
+      "problem": "missing"
+    },
+    {
+      "key": "docs/2025/file-0099.bin",
+      "problem": "missing"
+    }
+  ],
+  "issue_count": 300
+}

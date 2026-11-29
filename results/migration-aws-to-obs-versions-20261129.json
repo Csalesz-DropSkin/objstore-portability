@@ -1,0 +1,78 @@
+{
+  "label": "aws-to-obs-versions",
+  "target": "obs",
+  "prefix": "migration-versions/",
+  "checked": "2026-11-29T20:55:17+00:00",
+  "summary": {
+    "objects": 300,
+    "present": 300,
+    "content_ok": 300,
+    "content_type_ok": 300,
+    "metadata_ok": 300,
+    "metadata_case_preserved": 270,
+    "multipart_ok": 5,
+    "versioned_objects": 10,
+    "versions_preserved": 0
+  },
+  "rclone_metadata_keys": [
+    "btime",
+    "mtime"
+  ],
+  "extra_objects": 13,
+  "extra_versioned_copies": 13,
+  "extra_examples": [
+    "migration-versions/data/processed/file-0005-v2026-11-29-205109-000.bin",
+    "migration-versions/data/processed/file-0215-v2026-11-29-205125-000.bin",
+    "migration-versions/data/raw/file-0095-v2026-11-29-205115-000.bin",
+    "migration-versions/data/raw/file-0095-v2026-11-29-205116-000.bin",
+    "migration-versions/docs/2025/file-0155-v2026-11-29-205120-000.bin",
+    "migration-versions/docs/2025/file-0155-v2026-11-29-205121-000.bin",
+    "migration-versions/docs/2026/q4/file-0065-v2026-11-29-205113-000.bin",
+    "migration-versions/docs/2026/q4/file-0065-v2026-11-29-205114-000.bin",
+    "migration-versions/docs/2026/q4/file-0275-v2026-11-29-205130-000.bin",
+    "migration-versions/docs/file-0035-v2026-11-29-205111-000.bin"
+  ],
+  "issues": [
+    {
+      "key": "data/processed/file-0005.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "docs/file-0035.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "docs/2026/q4/file-0065.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "data/raw/file-0095.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "logs/file-0125.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "docs/2025/file-0155.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "images/file-0185.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "data/processed/file-0215.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "docs/file-0245.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "docs/2026/q4/file-0275.bin",
+      "problem": "versions 1/3"
+    }
+  ],
+  "issue_count": 10
+}

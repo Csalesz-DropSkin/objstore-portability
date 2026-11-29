@@ -1,0 +1,1204 @@
+{
+  "label": "obs-to-azure-nometa",
+  "target": "azure",
+  "prefix": "migration-nometa/",
+  "checked": "2026-11-29T21:05:55+00:00",
+  "summary": {
+    "objects": 300,
+    "present": 300,
+    "content_ok": 300,
+    "content_type_ok": 300,
+    "metadata_ok": 0,
+    "metadata_case_preserved": 0,
+    "multipart_ok": 5,
+    "versioned_objects": 10,
+    "versions_preserved": 0
+  },
+  "rclone_metadata_keys": [
+    "mtime"
+  ],
+  "extra_objects": 0,
+  "extra_versioned_copies": 0,
+  "extra_examples": [],
+  "issues": [
+    {
+      "key": "docs/file-0000.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "0",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:08.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0001.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "1",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0002.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "2",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0003.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "3",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0004.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "4",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0005.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "5",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0005.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "logs/file-0006.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "6",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0007.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "7",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0008.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "8",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0009.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "9",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0010.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "10",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0011.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "11",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0012.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "12",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0013.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "13",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0014.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "14",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:09.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0015.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "15",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0016.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "16",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0017.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "17",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0018.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "18",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0019.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "19",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0020.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "20",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0021.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "21",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0022.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "22",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0023.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "23",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0024.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "24",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0025.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "25",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0026.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "26",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0027.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "27",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0028.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "28",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0029.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "29",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0030.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "30",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:10.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0031.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "31",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0032.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "32",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0033.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "33",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0034.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "34",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0035.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "35",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0035.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "docs/2025/file-0036.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "36",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0037.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "37",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0038.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "38",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0039.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "39",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0040.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "40",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0041.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "41",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0042.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "42",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0043.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "43",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0044.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "44",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:11.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0045.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "45",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0046.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "46",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0047.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "47",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0048.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "48",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0049.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "49",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0050.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "50",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0051.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "51",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0052.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "52",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0053.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "53",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0054.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "54",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0055.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "55",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0056.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "56",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0057.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "57",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0058.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "58",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0059.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "59",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:12.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0060.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "60",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:13.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0061.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "61",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:13.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0062.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "62",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:13.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0063.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "63",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:13.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0064.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "64",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:13.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0065.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "65",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0065.bin",
+      "problem": "versions 1/3"
+    },
+    {
+      "key": "images/file-0066.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "66",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0067.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "67",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0068.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "68",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0069.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "69",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0070.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "70",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0071.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "71",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0072.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "72",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0073.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "73",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0074.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "74",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0075.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "75",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0076.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "76",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0077.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "77",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0078.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "78",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0079.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "79",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:14.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0080.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "80",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0081.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "81",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0082.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "82",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0083.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "83",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0084.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "84",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0085.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "85",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0086.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "86",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0087.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "87",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0088.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "88",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/processed/file-0089.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "89",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "logs/file-0090.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "90",
+        "project-name": "objstore-portability",
+        "mixed-case": "Value"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/file-0091.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "91",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2025/file-0092.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "92",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "docs/2026/q4/file-0093.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "93",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "images/file-0094.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "94",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:15.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0095.bin",
+      "problem": "metadata differs",
+      "expected": {
+        "author": "kallay",
+        "index": "95",
+        "project-name": "objstore-portability"
+      },
+      "got": {
+        "mtime": "2026-11-29T21:51:16.000000000+01:00"
+      }
+    },
+    {
+      "key": "data/raw/file-0095.bin",
+      "problem": "versions 1/3"
+    }
+  ],
+  "issue_count": 310
+}
